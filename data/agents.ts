@@ -20,6 +20,8 @@ export interface Agent {
     branchNmls?: string;
     bookingLink?: string;
     telegramTopicId?: number;
+    /** Optional visible Q&A. When present, the profile renders an FAQ section and FAQPage schema. */
+    faqs?: { question: string; answer: string }[];
 }
 
 export const agents: Record<string, Agent> = {
@@ -30,7 +32,7 @@ export const agents: Record<string, Agent> = {
         tagline: "Your dedicated advocate for inclusive home buying, selling or investing.",
         image: "/images/Arek_Alt_1.jpg",
         heroImageStyle: { objectPosition: '65% 10%' },
-        bio: "Arek Wtulich is a full-time, licensed CT Realtor who proudly serves the LGBTQ+ community and allies with enthusiasm, integrity, and a deeply personal approach to real estate. Since 2020, Arek has helped buyers and sellers across the state turn their housing goals into reality, with a special passion for guiding first-time homebuyers through what can often feel like an emotional and overwhelming process. His clients know him for his optimism, clear communication, and ability to create a calm, empowering experience from the first showing to the closing table.\n\nArek's dedication to excellence was recognized early in his career when he earned the Century 21 Quality Award in his first full year in the business. He believes that every client deserves not only expert market knowledge, but also a trusted advocate who understands the importance of feeling safe, seen, and supported, especially when making one of life's biggest financial and personal decisions.\n\nA passionate leader and advocate, Arek is deeply involved in both the real estate and LGBTQ+ communities. He served on the Board of Directors for the Tri-County Alliance of Realtors, where he was the 2025 Vice President. He is also a HYPE Ambassador with Hartford Young Professionals & Entrepreneurs and an active member of BNI Rocky Hill.",
+        bio: "Arek Wtulich is a full-time, licensed CT Realtor who proudly serves the LGBTQ+ community and allies with enthusiasm, integrity, and a deeply personal approach to real estate. Since 2020, Arek has helped buyers and sellers across the state turn their housing goals into reality, with a special passion for guiding first-time homebuyers through what can often feel like an emotional and overwhelming process. His clients know him for his optimism, clear communication, and ability to create a calm, empowering experience from the first showing to the closing table.\n\nArek's dedication to excellence was recognized early in his career when he earned the Century 21 Quality Award in his first full year in the business. He believes that every client deserves not only expert market knowledge, but also a trusted advocate who understands the importance of feeling safe, seen, and supported, especially when making one of life's biggest financial and personal decisions.\n\nA passionate leader and advocate, Arek is deeply involved in both the real estate and LGBTQ+ communities. He served on the Board of Directors for the Tri-County Alliance of Realtors, where he was the 2025 Vice President. He is also a HYPE Ambassador with Hartford Young Professionals & Entrepreneurs and an active member of BNI Rocky Hill.\n\nBased in the Hartford area, Arek works with buyers and sellers across Hartford, Middlesex, New Haven, and Tolland Counties — from West Hartford, Newington, Rocky Hill, and Wethersfield to Glastonbury, New Britain, Berlin, Cromwell, Middletown, and Manchester. Whether you are a first-time buyer working through Connecticut down payment programs, a couple relocating from out of state, or an investor weighing a multi-family property, he builds a plan around your timeline and keeps every step — from pre-approval to the closing table — clear, calm, and low-stress.",
         role: "agent",
         stats: [
             { label: "Experience", value: "Since 2020" },
@@ -51,7 +53,29 @@ export const agents: Record<string, Agent> = {
             "Trusted advocate for LGBTQ+ community and allies"
         ],
         instagram: "@areksellsre",
-        website: "https://arekwtulich.com/"
+        website: "https://arekwtulich.com/",
+        faqs: [
+            {
+                question: "What areas of Connecticut does Arek Wtulich serve?",
+                answer: "Arek works with buyers and sellers across Hartford, Middlesex, New Haven, and Tolland Counties, including West Hartford, Newington, Rocky Hill, Wethersfield, Glastonbury, New Britain, Berlin, Cromwell, Middletown, and Manchester. If you are looking elsewhere in the state, he can connect you with a trusted LGBTQ+ friendly agent in that area."
+            },
+            {
+                question: "Does Arek specialize in first-time homebuyers?",
+                answer: "Yes. Guiding first-time buyers is one of his core specialties. He walks you through pre-approval, showings, inspections, and Connecticut buyer programs so the process feels manageable instead of overwhelming."
+            },
+            {
+                question: "Is Arek Wtulich experienced with LGBTQ+ buyers and sellers?",
+                answer: "Yes. Arek proudly serves the LGBTQ+ community and allies, and he was the 2025 Vice President of the Tri-County Alliance of Realtors. He is also a HYPE Ambassador with Hartford Young Professionals & Entrepreneurs and an active member of BNI Rocky Hill."
+            },
+            {
+                question: "Can Arek help with multi-family or investment properties?",
+                answer: "Yes. Multi-family homes are one of his specialties, along with residential listings and LGBTQ+ relocation. If you are weighing an owner-occupied multi-family or a straight investment, he will walk you through the numbers and the local market."
+            },
+            {
+                question: "How do I start working with Arek?",
+                answer: "Use the contact form on this page to set up a no-pressure intro call. Arek will talk through your goals, timeline, and budget, then map out the next steps."
+            }
+        ]
     },
     abby: {
         id: "abby",

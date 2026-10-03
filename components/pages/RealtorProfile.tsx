@@ -109,6 +109,15 @@ const RealtorProfile: React.FC = () => {
                     },
                 ],
             },
+            ...(agent.faqs?.length ? [{
+                '@context': 'https://schema.org',
+                '@type': 'FAQPage',
+                mainEntity: agent.faqs.map(({ question, answer }) => ({
+                    '@type': 'Question',
+                    name: question,
+                    acceptedAnswer: { '@type': 'Answer', text: answer },
+                })),
+            }] : []),
         ];
 
         return { pageTitle, pageDescription, canonicalUrl, imageUrl, structuredData };
@@ -491,6 +500,25 @@ const RealtorProfile: React.FC = () => {
                             </div>
                         </div>
                     </div>
+
+                    {agent.faqs && agent.faqs.length > 0 && (
+                        <section aria-labelledby="agent-faq-heading" className="mt-10 lg:mt-16 px-4 md:px-6 lg:px-0">
+                            <h2 id="agent-faq-heading" className="text-2xl md:text-3xl font-serif font-bold text-slate-900 mb-6 text-center">
+                                Frequently Asked Questions
+                            </h2>
+                            <div className="max-w-4xl mx-auto space-y-3 md:space-y-4">
+                                {agent.faqs.map((item, index) => (
+                                    <details key={index} className="group bg-white rounded-2xl border border-slate-100 shadow-sm overflow-hidden">
+                                        <summary className="flex items-start justify-between gap-4 cursor-pointer list-none p-5 md:p-6">
+                                            <span className="font-semibold text-slate-900 text-sm md:text-base leading-snug">{item.question}</span>
+                                            <ChevronDown className="w-5 h-5 text-purple-500 shrink-0 mt-0.5 transition-transform duration-300 group-open:rotate-180" />
+                                        </summary>
+                                        <p className="px-5 md:px-6 pb-5 md:pb-6 -mt-1 text-slate-600 leading-relaxed text-sm md:text-base">{item.answer}</p>
+                                    </details>
+                                ))}
+                            </div>
+                        </section>
+                    )}
                 </div>
             </main>
 

@@ -1,12 +1,10 @@
 import React from 'react';
-import { useNavigate } from 'react-router-dom';
 import { ArrowRight, Medal, Target, MapPin, Building2, Quote, BadgeCheck, Star, CheckCircle2, Landmark, Scale, Instagram, Briefcase } from 'lucide-react';
 import { agents } from '../data/agents';
 import { motion } from 'framer-motion';
 import { ExploreProfileButton } from './ui/explore-profile-button';
 
 const AgentFinder: React.FC = () => {
-  const navigate = useNavigate();
   const allMembers = Object.values(agents);
 
   // Separate agents (top row) from support professionals (bottom row)
@@ -126,7 +124,7 @@ const AgentFinder: React.FC = () => {
               <div className="pt-0 md:pt-2">
                 <ExploreProfileButton
                   label="View Full Profile"
-                  onClick={() => navigate(`/agent/${agent.id}`)}
+                  to={`/agent/${agent.id}`}
                 />
               </div>
             </div>
