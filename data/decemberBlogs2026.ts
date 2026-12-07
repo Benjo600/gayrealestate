@@ -266,4 +266,94 @@ export const DECEMBER_2026_BLOGS: BlogPost[] = [
     author: "Arek Wtulich",
     authorRole: "Licensed CT Realtor & LGBTQ+ Community Advocate",
   },
+  {
+    id: 78,
+    slug: "sewer-scope-inspection-connecticut",
+    title: "Do You Need a Sewer Scope Inspection Before Buying a Connecticut Home?",
+    excerpt: "Find out when a sewer scope is useful, how it differs from a standard inspection, and what to do with the results.",
+    seoKeywords: "sewer scope inspection Connecticut, sewer camera inspection for home buyers, sewer scope before buying a home",
+    content: `
+      <p><strong>October 2026 backfill</strong></p>
+      <p class="lead-paragraph">An older Connecticut house can look great inside while the pipe carrying wastewater away from it is still an unknown. If you’re deciding whether to pay for a sewer scope, first confirm the home is connected to public sewer, what the inspection would cover, and who is responsible for the section being checked. Those answers tell you whether the test will help you decide.</p>
+      <h2>What a sewer scope does, and what it doesn’t</h2>
+      <p>A sewer scope uses a camera to look inside an accessible section of sewer line. It is not the same as turning on fixtures during a standard inspection. Ask the inspector how they’ll access the line, how far they expect to reach, and whether you’ll get video, a written explanation, and an approximate location for any concern. A report that stops short should tell you where it stopped and why.</p>
+      <p>Don’t book the same service for every property. For a home served by a private septic system, start with our <a href="/blog/buying-house-well-septic-connecticut">well and septic buyer checklist</a> and ask what evaluation fits that system. For a condo or a property with a shared connection, ask who owns and maintains the portion you’re concerned about. Verify with the relevant utility, municipality, or association rather than assuming the property line settles it.</p>
+      <h2>When it’s worth asking for a quote</h2>
+      <p>Ask about a scope if the seller reports backups, the pipe’s age or repair history is unclear, or the standard inspection flags drainage concerns. These are reasons to investigate, not diagnoses. Request the price for the work in writing and clarify whether locating a problem, clearing access, or returning for a second visit costs extra.</p>
+      <p>The <a href="https://www.gharonline.com/clientuploads/PDFs/LFTL_NC8_Sewer_Line_Inspection_Rider.pdf">Greater Hartford Association of REALTORS’ inspection rider</a> illustrates why this is worth discussing before deadlines are set. Ask your agent and attorney whether any sewer inspection is covered by your specific agreement and how much time you have. A sample form is not the contract you signed.</p>
+      <h2>The video came back. Now what?</h2>
+      <div class="overflow-x-auto" tabindex="0" role="region" aria-label="Article comparison table"><table>
+      <thead>
+      <tr>
+      <th scope="col"><strong>What the report says</strong></th>
+      <th scope="col"><strong>A useful next step</strong></th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td>Accessible section looks clear</td>
+      <td>Confirm which sections were and weren’t seen. Keep the report; don’t treat it as a guarantee for the whole line.</td>
+      </tr>
+      <tr>
+      <td>It shows roots, an offset, or another concern</td>
+      <td>Ask the inspector to explain the location and severity. Get a licensed contractor’s written scope and price before you decide whether to request a repair or a credit.</td>
+      </tr>
+      <tr>
+      <td>Camera couldn’t get through</td>
+      <td>Ask what stopped it and whether another access point or follow-up can fill the gap. An incomplete view isn’t a clean bill of health.</td>
+      </tr>
+      </tbody>
+      </table></div>
+      <h2>Compare the decision, not just the price of the camera</h2>
+      <p>Imagine you’re choosing between two otherwise suitable homes. One has documentation of a recent replacement; the other has no records and the camera could not reach the full section. Verify what the paperwork covers on the first home. On the second, decide whether the missing information warrants further inspection before you commit. You don’t need to assume the second line is failing to recognize that you have more uncertainty to price.</p>
+      <p>Ask three questions before the inspection window ends: <strong>What did we actually see? Who is responsible for that section? What would the next step cost?</strong> If the issue turns out to be one of several findings, our <a href="/blog/home-inspections-connecticut-lgbtq-buyers">Connecticut home inspection guide</a> covers how to review the wider report with your agent.</p>
+      <p><a href="/contact">Contact GayRealEstateCT</a> to talk through your Connecticut move.</p>
+    `,
+    image: "/hero-house.png",
+    category: "BUYING GUIDE",
+    date: "2026-12-28",
+    readTime: "3 MIN READ",
+    author: "Arek Wtulich",
+    authorRole: "Licensed CT Realtor & LGBTQ+ Community Advocate",
+  },
+  {
+    id: 79,
+    slug: "final-walk-through-unfinished-repairs-connecticut",
+    title: "Final Walk-Through Checklist: What If the Seller Didn’t Make the Repairs?",
+    excerpt: "Use this buyer checklist to document unfinished repairs and get clear guidance before closing.",
+    seoKeywords: "final walk-through checklist, seller did not complete repairs, Connecticut closing walk-through",
+    content: `
+      <p><strong>October 2026 backfill</strong></p>
+      <p class="lead-paragraph">You walk in the day before closing and the basement repair you expected to see looks untouched. Before you decide what it means, pull up the signed repair agreement and compare the property with what was actually promised. If the work is missing, incomplete, or different, document what you can see and call your agent and closing attorney before proceeding.</p>
+      <h2>Bring these three things to the walk-through</h2>
+      <ul>
+      <li>The signed contract and any signed repair agreement. Highlight each repair and any paperwork the seller agreed to provide.</li>
+      <li>Your original photos or relevant inspection pages. Use them to compare the same location, not to reopen every item on the report.</li>
+      <li>Your phone and a short checklist. Keep observations factual: what you saw, where you saw it, and which agreed item it relates to.</li>
+      </ul>
+      <p>The <a href="https://www.nar.realtor/news/tools/client-education/handouts-for-buyers/checklist-your-final-walk-through">National Association of REALTORS’ final walk-through checklist</a> covers the general visit. For repairs, add a line for the promised work, any receipt or permit expected under the agreement, and what you can verify safely. Don’t dismantle anything or try unfamiliar equipment to prove an issue.</p>
+      <h2>Separate missing work from missing proof</h2>
+      <p>Imagine the agreement calls for a plumber to fix a leak below the kitchen sink and provide an invoice. At the walk-through, the cabinet looks dry, but nobody can find the invoice. That’s a documentation gap. If water is dripping while the tap runs, that’s an observed condition to report. If the space is blocked and you can’t verify anything, record it as not checked rather than assuming the work was done or not done.</p>
+      <p>Use the same distinction for damage after move-out. A scratch you notice for the first time isn’t automatically a change. Compare it with your earlier photos, and flag what you know without guessing when it happened.</p>
+      <h2>If something isn’t right, do this before signing</h2>
+      <ol>
+      <li>Take a photo if you can do so safely. Note the room, time, and the exact repair term or condition you’re checking.</li>
+      <li>Send one short message to your agent and attorney. If you have a closing appointment soon, say when it is so they can advise in time.</li>
+      <li>Ask what the agreement allows and how any proposed resolution would be documented. Don’t assume you can delay closing, demand a credit, or walk away. If financing is involved, ask whether the lender needs to approve any change.</li>
+      </ol>
+      <h2>A message you can copy</h2>
+      <p>“During today’s walk-through, we noticed [what we saw] in [room]. The signed repair agreement says [what was promised]. Photos are attached. Closing is scheduled for [time]. Can you confirm what we should do before signing?”</p>
+      <h2>Know which decision you’re making</h2>
+      <p>An inspection helps you understand the property before deciding whether to move forward. A final walk-through helps you check its condition and any agreed work before closing. It isn’t the time to restart the entire inspection. Check what was promised, record what you found, and use your contract team to decide whether the issue needs to be resolved before you sign.</p>
+      <p>If you’re earlier in the process and haven’t negotiated repairs yet, start with our <a href="/blog/home-inspections-connecticut-lgbtq-buyers">Connecticut home inspection guide</a>. Then bring this checklist back when you have a signed repair list and a closing date.</p>
+      <p>Related reading: <a href="/blog/connecticut-real-estate-contingencies-explained">Connecticut real-estate contingencies</a>.</p>
+      <p><a href="/contact">Contact GayRealEstateCT</a> to talk through your Connecticut move.</p>
+    `,
+    image: "/hero-house.png",
+    category: "BUYING GUIDE",
+    date: "2026-12-30",
+    readTime: "3 MIN READ",
+    author: "Arek Wtulich",
+    authorRole: "Licensed CT Realtor & LGBTQ+ Community Advocate",
+  },
 ];

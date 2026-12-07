@@ -1668,6 +1668,30 @@ export const BLOG_META: EdgeBlogMeta[] = [
     "faq": []
   },
   {
+    "slug": "sewer-scope-inspection-connecticut",
+    "title": "Do You Need a Sewer Scope Inspection Before Buying a Connecticut Home?",
+    "excerpt": "Find out when a sewer scope is useful, how it differs from a standard inspection, and what to do with the results.",
+    "image": "/hero-house.png",
+    "category": "BUYING GUIDE",
+    "date": "2026-12-28",
+    "author": "Arek Wtulich",
+    "authorRole": "Licensed CT Realtor & LGBTQ+ Community Advocate",
+    "seoKeywords": "sewer scope inspection Connecticut, sewer camera inspection for home buyers, sewer scope before buying a home",
+    "faq": []
+  },
+  {
+    "slug": "final-walk-through-unfinished-repairs-connecticut",
+    "title": "Final Walk-Through Checklist: What If the Seller Didn’t Make the Repairs?",
+    "excerpt": "Use this buyer checklist to document unfinished repairs and get clear guidance before closing.",
+    "image": "/hero-house.png",
+    "category": "BUYING GUIDE",
+    "date": "2026-12-30",
+    "author": "Arek Wtulich",
+    "authorRole": "Licensed CT Realtor & LGBTQ+ Community Advocate",
+    "seoKeywords": "final walk-through checklist, seller did not complete repairs, Connecticut closing walk-through",
+    "faq": []
+  },
+  {
     "slug": "connecticut-radon-testing-home-buyers",
     "title": "Connecticut Radon Testing When Buying a Home: Costs, Results & Next Steps",
     "excerpt": "Buying a home in Connecticut? Learn when to test for radon, how to read the results, what mitigation involves, and how to protect your deal.",
