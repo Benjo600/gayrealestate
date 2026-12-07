@@ -1,3 +1,4 @@
+import { DECEMBER_2026_BLOGS } from './decemberBlogs2026';
 import { AUGUST_2026_BLOGS } from './augustBlogs2026';
 import { JULY_2026_BLOGS } from './julyBlogs2026';
 
@@ -2028,6 +2029,7 @@ export const BLOG_POSTS: BlogPost[] = [
     authorRole: "Licensed CT Realtor | Litchfield County Specialist"
   },
   ...JULY_2026_BLOGS as BlogPost[],
+  ...DECEMBER_2026_BLOGS,
   ...AUGUST_2026_BLOGS as BlogPost[],
 ];
 

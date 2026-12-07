@@ -13,13 +13,12 @@ const BASE = 'https://www.gayrealestatect.net';
 // Pages that should never appear in the sitemap (e.g. time-limited noindex pages).
 const NOINDEX_SLUGS = new Set([]);
 
-// Live posts live in blogs.ts (inline objects) plus julyBlogs2026.ts, which is
-// spread into BLOG_POSTS at runtime. A regex over blogs.ts alone misses July
-// posts because they only appear as `...JULY_2026_BLOGS` there.
+// Keep this list in sync with BLOG_POSTS and its monthly imports.
 const blogSources = [
   path.join(ROOT, 'data', 'blogs.ts'),
   path.join(ROOT, 'data', 'julyBlogs2026.ts'),
   path.join(ROOT, 'data', 'augustBlogs2026.ts'),
+  path.join(ROOT, 'data', 'decemberBlogs2026.ts'),
 ];
 const agentsSrc = fs.readFileSync(path.join(ROOT, 'data', 'agents.ts'), 'utf8');
 
