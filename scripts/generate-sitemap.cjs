@@ -156,6 +156,7 @@ try {
     title: p.title,
     excerpt: p.excerpt,
     image: p.image,
+    ...(p.imageAlt ? { imageAlt: p.imageAlt } : {}),
     category: p.category,
     date: p.date,
     author: p.author,
@@ -192,6 +193,7 @@ try {
     `  title: string;\n` +
     `  excerpt: string;\n` +
     `  image: string;\n` +
+    `  imageAlt?: string;\n` +
     `  category: string;\n` +
     `  date: string;\n` +
     `  author: string;\n` +

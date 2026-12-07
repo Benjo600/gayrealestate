@@ -225,7 +225,7 @@ function resolveMeta(path: string): PageMeta {
       title = `${post.title} | Gay Real Estate CT`;
       description = truncate(post.excerpt);
       ogImage = toAbsoluteImage(post.image);
-      ogImageAlt = post.title;
+      ogImageAlt = post.imageAlt || post.title;
     } else {
       const curated = BLOG_DATA[slug];
       if (curated) {
@@ -374,12 +374,12 @@ function buildBlogJsonLd(path: string): string {
     datePublished: post.date,
     dateModified: post.date,
     articleSection: post.category,
-    author: {
+    ...(post.author ? { author: {
       "@type": "Person",
       name: post.author,
       jobTitle: authorJobTitle,
       ...(authorAgentId ? { url: `${BASE_DOMAIN}/agent/${authorAgentId}` } : {}),
-    },
+    } } : {}),
     publisher: {
       "@type": "Organization",
       name: "GayRealEstateCT.net",
@@ -435,7 +435,7 @@ function buildNoscriptBody(path: string): string {
     const post = BLOG_META.find((p) => p.slug === slug);
     if (!post) return "";
     const canonicalUrl = `${BASE_DOMAIN}/blog/${post.slug}`;
-    return `<noscript><article><h1>${esc(post.title)}</h1><p><em>By ${esc(post.author)} — ${esc(post.date)}</em></p><p>${esc(post.excerpt)}</p><p><a href="${canonicalUrl}">${esc(post.title)}</a> — <a href="${BASE_DOMAIN}/blog">All articles</a> — GayRealEstateCT.net</p></article></noscript>`;
+    return `<noscript><article><h1>${esc(post.title)}</h1><p><em>${post.author ? `By ${esc(post.author)} — ` : ''}${esc(post.date)}</em></p><p>${esc(post.excerpt)}</p><p><a href="${canonicalUrl}">${esc(post.title)}</a> — <a href="${BASE_DOMAIN}/blog">All articles</a> — GayRealEstateCT.net</p></article></noscript>`;
   }
   if (path.startsWith("/agent/")) {
     const agent = AGENT_META[path.replace("/agent/", "")];

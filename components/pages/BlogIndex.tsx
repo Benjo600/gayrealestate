@@ -85,7 +85,7 @@ const BlogIndex: React.FC = () => {
                             <div className="relative aspect-[16/9] overflow-hidden bg-slate-100">
                                 <img
                                     src={post.image}
-                                    alt={post.title}
+                                    alt={post.imageAlt ?? post.title}
                                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                                     style={{ objectPosition: 'center 30%' }}
                                     loading="lazy"
@@ -106,10 +106,12 @@ const BlogIndex: React.FC = () => {
 
                                 <div className="mt-auto pt-6 border-t border-slate-100">
                                     <div className="flex flex-wrap items-center text-sm text-slate-500 gap-y-2">
-                                        <div className="flex items-center w-full mb-2">
-                                            <User className="w-4 h-4 mr-2 text-purple-500 flex-shrink-0" />
-                                            <span className="truncate">{post.author}</span>
-                                        </div>
+                                        {post.author && (
+                                            <div className="flex items-center w-full mb-2">
+                                                <User className="w-4 h-4 mr-2 text-purple-500 flex-shrink-0" />
+                                                <span className="truncate">{post.author}</span>
+                                            </div>
+                                        )}
                                         {!collectionSlugs.has(post.slug) && (
                                             <div className="flex items-center mr-4">
                                                 <Calendar className="w-4 h-4 mr-2 text-purple-500" />

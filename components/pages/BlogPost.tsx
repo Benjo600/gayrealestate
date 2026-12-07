@@ -123,7 +123,7 @@ const BlogCTAForm: React.FC<BlogCTAFormProps> = ({ postTitle, authorName, agentI
 
             const text = [
                 `📰 <b>Blog Enquiry — "${postTitle}"</b>`,
-                `<i>Submitted by a reader of ${authorName}'s article</i>`,
+                `<i>Submitted by a reader${authorName ? ` of ${authorName}'s article` : ' of this article'}</i>`,
                 '',
                 `👤 <b>Name:</b> ${form.name}`,
                 `📧 <b>Email:</b> ${form.email}`,
@@ -266,12 +266,12 @@ const BlogPost: React.FC = () => {
                     datePublished: post.date,
                     dateModified: post.date,
                     articleSection: post.category,
-                    author: {
+                    ...(post.author ? { author: {
                         '@type': 'Person',
                         name: post.author,
                         jobTitle: post.authorRole,
                         ...(agentId ? { url: `${BASE_URL}/agent/${agentId}` } : {}),
-                    },
+                    } } : {}),
                     publisher: {
                         '@type': 'Organization',
                         name: 'GayRealEstateCT.net',
@@ -310,9 +310,9 @@ const BlogPost: React.FC = () => {
                     {...blogSEOData}
                     ogType="article"
                     ogImage={post.image.startsWith('http') ? post.image : `${BASE_URL}${post.image}`}
-                    ogImageAlt={post.title}
+                    ogImageAlt={post.imageAlt ?? post.title}
                     keywords={post.seoKeywords}
-                    author={post.author}
+                    author={post.author || undefined}
                     twitterCreator="@GayRealEstateCT"
                 />
             )}
@@ -406,7 +406,7 @@ const BlogPost: React.FC = () => {
                             transition={{ duration: 0.6, delay: 0.2 }}
                             className="flex flex-wrap items-center gap-8 md:gap-12"
                         >
-                            {agent ? (
+                            {post.author && (agent ? (
                                 <Link to={`/agent/${agent.id}`} className="flex items-center gap-4 group">
                                     <div className="relative p-1 rounded-2xl bg-white border border-slate-200 group-hover:border-brand-400 transition-colors shadow-sm">
                                         <img src={agent.image} alt={agent.name} className="w-16 h-16 md:w-20 md:h-20 rounded-xl object-cover grayscale-[0.05] group-hover:grayscale-0 transition-all" style={{ objectPosition: 'center 20%' }} />
@@ -423,9 +423,9 @@ const BlogPost: React.FC = () => {
                                     </div>
                                     <p className="text-slate-900 font-bold text-lg">{post.author}</p>
                                 </div>
-                            )}
-                            
-                            <div className="hidden sm:block h-12 w-px bg-slate-200" />
+                            ))}
+
+                            {post.author && <div className="hidden sm:block h-12 w-px bg-slate-200" />}
                             
                             <div className="flex flex-col">
                                 <span className="text-slate-400 text-[10px] font-black uppercase tracking-widest mb-1.5">Published</span>
@@ -446,12 +446,15 @@ const BlogPost: React.FC = () => {
                 >
                     <img 
                         src={post.image} 
-                        alt={post.title} 
+                        alt={post.imageAlt ?? post.title}
                         className="w-full h-full object-cover" 
                         style={{ objectPosition: 'center 28%' }}
                         fetchPriority="high" 
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent" />
+                    {post.image.startsWith('/images/blog-heroes/december-2026/') && (
+                        <span className="absolute bottom-3 right-3 rounded bg-slate-950/75 px-2 py-1 text-xs text-white">Illustrative image</span>
+                    )}
                 </motion.div>
             </div>
 
@@ -593,14 +596,16 @@ const BlogPost: React.FC = () => {
                         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-center">
                             <div>
                                 <h2 className="text-2xl sm:text-4xl md:text-6xl font-display font-bold text-slate-900 mb-4 md:mb-8 leading-[1.1] tracking-tight">
-                                    Reach out to <span className="pride-gradient-text italic">{post.author.split(' ')[0]}</span> Today.
+                                    {post.author
+                                        ? <>Reach out to <span className="pride-gradient-text italic">{post.author.split(' ')[0]}</span> Today.</>
+                                        : <>Reach out to <span className="pride-gradient-text italic">GayRealEstateCT</span>.</>}
                                 </h2>
                                 <p className="text-base md:text-lg text-slate-500 font-light leading-relaxed mb-4 max-w-lg">
-                                    Have questions about this article? Connect with {post.author.split(' ')[0]} for expert, LGBTQ+ inclusive real estate guidance in Connecticut.
+                                    Have questions about this article? {post.author ? `Connect with ${post.author.split(' ')[0]}` : 'Contact our team'} for LGBTQ+ inclusive real estate guidance in Connecticut.
                                 </p>
                             </div>
                             <div className="bg-white/80 backdrop-blur-xl rounded-xl md:rounded-[3rem] p-5 md:p-12 shadow-xl shadow-slate-200 border border-white">
-                                <BlogCTAForm postTitle={post.title} authorName={post.author} agentId={agentId} />
+                                <BlogCTAForm postTitle={post.title} authorName={post.author} agentId={post.contactAgentId || agentId} />
                             </div>
                         </div>
                     </div>

@@ -9,11 +9,13 @@ export interface BlogPost {
   excerpt: string;
   content: string; // HTML content
   image: string;
+  imageAlt?: string;
   category: string;
   date: string;
   readTime: string;
   author: string;
   authorRole: string;
+  contactAgentId?: string;
   seoKeywords?: string;
   faq?: { question: string; answer: string }[];
 }

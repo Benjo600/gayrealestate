@@ -27,12 +27,14 @@ export const DECEMBER_2026_BLOGS: BlogPost[] = [
       <p>“Could you share any foundation disclosures, inspections, testing, or repair records for this house? If there’s been a replacement or structural repair, could you include the permits and completion documents?” That one message can tell you what to ask next. For the rest of the process, see our <a href="/blog/home-inspections-connecticut-lgbtq-buyers">Connecticut home inspection guide</a>.</p>
       <p><a href="/contact">Contact GayRealEstateCT</a> to talk through your Connecticut move.</p>
     `,
-    image: "/hero-house.png",
+    image: "/images/blog-heroes/december-2026/connecticut-crumbling-foundations-home-buyers.webp",
+    imageAlt: "Unfinished concrete basement wall with a visible crack",
     category: "BUYING GUIDE",
     date: "2026-12-07",
     readTime: "3 MIN READ",
-    author: "Arek Wtulich",
-    authorRole: "Licensed CT Realtor & LGBTQ+ Community Advocate",
+    author: "",
+    authorRole: "",
+    contactAgentId: "arek",
   },
   {
     id: 73,
@@ -60,12 +62,14 @@ export const DECEMBER_2026_BLOGS: BlogPost[] = [
       <p><strong>Sources and related reading: </strong><a href="https://www.cga.ct.gov/current/pub/chap_876.htm#sec_51-88a">Connecticut General Statutes § 51-88a: real-estate closings</a>; <a href="https://www.consumerfinance.gov/owning-a-home/beware-mortgage-closing-scams/">CFPB: protecting closing funds from scams</a>; <a href="/blog/selling-home-connecticut-lgbtq">GayRealEstateCT: selling a home in Connecticut</a></p>
       <p><a href="/contact">Contact GayRealEstateCT</a> to talk through your Connecticut move.</p>
     `,
-    image: "/hero-house.png",
+    image: "/images/blog-heroes/december-2026/selling-connecticut-house-from-out-of-state.webp",
+    imageAlt: "House keys and moving boxes by an empty entryway",
     category: "SELLING GUIDE",
     date: "2026-12-07",
     readTime: "4 MIN READ",
-    author: "Arek Wtulich",
-    authorRole: "Licensed CT Realtor & LGBTQ+ Community Advocate",
+    author: "",
+    authorRole: "",
+    contactAgentId: "arek",
   },
   {
     id: 74,
@@ -132,12 +136,14 @@ export const DECEMBER_2026_BLOGS: BlogPost[] = [
       <p>Related reading: <a href="/blog/connecticut-property-taxes-by-town">Connecticut property taxes by town</a>.</p>
       <p><a href="/contact">Contact GayRealEstateCT</a> to talk through your Connecticut move.</p>
     `,
-    image: "/hero-house.png",
+    image: "/images/blog-heroes/december-2026/new-britain-ct-home-price-comparison.webp",
+    imageAlt: "Modest detached homes on a Connecticut residential street",
     category: "BUYING GUIDE",
     date: "2026-12-07",
     readTime: "3 MIN READ",
-    author: "Arek Wtulich",
-    authorRole: "Licensed CT Realtor & LGBTQ+ Community Advocate",
+    author: "",
+    authorRole: "",
+    contactAgentId: "arek",
   },
   {
     id: 75,
@@ -164,12 +170,14 @@ export const DECEMBER_2026_BLOGS: BlogPost[] = [
       <p><strong>Sources and related reading: </strong><a href="https://cv.westhartfordct.gov/CityViewPortal/">Town of West Hartford: CityView property and permit search</a>; <a href="https://www.westhartfordct.gov/town-departments/building/permits">Town of West Hartford: permits and historical records</a>; <a href="/blog/home-inspections-connecticut-lgbtq-buyers">GayRealEstateCT: Connecticut home inspection guide</a>; <a href="/blog/connecticut-seller-disclosure-form-buyers">GayRealEstateCT: seller disclosure guide</a></p>
       <p><a href="/contact">Contact GayRealEstateCT</a> to talk through your Connecticut move.</p>
     `,
-    image: "/west-hartford-lgbtq-hero.jpg",
+    image: "/images/blog-heroes/december-2026/west-hartford-building-permits-home-buyers.webp",
+    imageAlt: "Suburban house addition and architectural plans",
     category: "BUYING GUIDE",
     date: "2026-12-07",
     readTime: "5 MIN READ",
-    author: "Arek Wtulich",
-    authorRole: "Licensed CT Realtor & LGBTQ+ Community Advocate",
+    author: "",
+    authorRole: "",
+    contactAgentId: "arek",
   },
   {
     id: 76,
@@ -221,12 +229,14 @@ export const DECEMBER_2026_BLOGS: BlogPost[] = [
       <p>If you’re still choosing towns, start with our <a href="/blog/moving-nyc-to-connecticut-lgbtq">guide to moving from NYC to Connecticut</a>. Once you have addresses, use this test to decide which one you’d still be happy commuting from six months after the move.</p>
       <p><a href="/contact">Contact GayRealEstateCT</a> to talk through your Connecticut move.</p>
     `,
-    image: "/stamford-ct-lgbtq-hero.jpg",
+    image: "/images/blog-heroes/december-2026/stamford-train-station-parking-home-buyers.webp",
+    imageAlt: "Commuter train beside a parking area in Stamford",
     category: "RELOCATION",
     date: "2026-12-07",
     readTime: "3 MIN READ",
-    author: "Arek Wtulich",
-    authorRole: "Licensed CT Realtor & LGBTQ+ Community Advocate",
+    author: "",
+    authorRole: "",
+    contactAgentId: "arek",
   },
   {
     id: 77,
@@ -253,12 +263,14 @@ export const DECEMBER_2026_BLOGS: BlogPost[] = [
       <p><strong>Sources and related reading: </strong><a href="https://www.consumerfinance.gov/ask-cfpb/when-do-i-get-a-closing-disclosure-en-179/">CFPB: when you receive a Closing Disclosure</a>; <a href="/blog/selling-home-connecticut-lgbtq">GayRealEstateCT: selling a home in Connecticut</a>; <a href="/blog/connecticut-real-estate-contingencies-explained">GayRealEstateCT: offer contingencies</a></p>
       <p><a href="/contact">Contact GayRealEstateCT</a> to talk through your Connecticut move.</p>
     `,
-    image: "/hero-house.png",
+    image: "/images/blog-heroes/december-2026/sell-before-buying-next-home-connecticut.webp",
+    imageAlt: "Two sets of house keys beside boxes and a calendar",
     category: "SELLING GUIDE",
     date: "2026-12-07",
     readTime: "5 MIN READ",
-    author: "Arek Wtulich",
-    authorRole: "Licensed CT Realtor & LGBTQ+ Community Advocate",
+    author: "",
+    authorRole: "",
+    contactAgentId: "arek",
   },
   {
     id: 78,
@@ -302,12 +314,14 @@ export const DECEMBER_2026_BLOGS: BlogPost[] = [
       <p>Ask three questions before the inspection window ends: <strong>What did we actually see? Who is responsible for that section? What would the next step cost?</strong> If the issue turns out to be one of several findings, our <a href="/blog/home-inspections-connecticut-lgbtq-buyers">Connecticut home inspection guide</a> covers how to review the wider report with your agent.</p>
       <p><a href="/contact">Contact GayRealEstateCT</a> to talk through your Connecticut move.</p>
     `,
-    image: "/hero-house.png",
+    image: "/images/blog-heroes/december-2026/sewer-scope-inspection-connecticut.webp",
+    imageAlt: "Sewer inspection camera and reel beside a residential cleanout",
     category: "BUYING GUIDE",
     date: "2026-12-07",
     readTime: "3 MIN READ",
-    author: "Arek Wtulich",
-    authorRole: "Licensed CT Realtor & LGBTQ+ Community Advocate",
+    author: "",
+    authorRole: "",
+    contactAgentId: "arek",
   },
   {
     id: 79,
@@ -341,12 +355,14 @@ export const DECEMBER_2026_BLOGS: BlogPost[] = [
       <p>Related reading: <a href="/blog/connecticut-real-estate-contingencies-explained">Connecticut real-estate contingencies</a>.</p>
       <p><a href="/contact">Contact GayRealEstateCT</a> to talk through your Connecticut move.</p>
     `,
-    image: "/hero-house.png",
+    image: "/images/blog-heroes/december-2026/final-walk-through-unfinished-repairs-connecticut.webp",
+    imageAlt: "Empty room with an unfinished wall repair",
     category: "BUYING GUIDE",
     date: "2026-12-07",
     readTime: "3 MIN READ",
-    author: "Arek Wtulich",
-    authorRole: "Licensed CT Realtor & LGBTQ+ Community Advocate",
+    author: "",
+    authorRole: "",
+    contactAgentId: "arek",
   },
   {
     id: 84,
@@ -366,12 +382,14 @@ export const DECEMBER_2026_BLOGS: BlogPost[] = [
       <p>Ask an agent for one plan with basic cleaning and safe access, and another with a short list of repairs. For each plan, ask what buyers are likely to notice, what the work might cost, and how much time it adds. An inherited house can contain belongings that are not yours to discard, so get the family's and attorney’s guidance before anyone starts removing valuables or paperwork.</p>
       <p>Before accepting an offer, confirm that the closing date works with the attorney’s timeline, and review expected sale costs separately from any tax questions. Our <a href="/blog/connecticut-closing-costs">Connecticut closing-cost guide</a> can help you plan that conversation. <a href="/contact">Contact GayRealEstateCT</a> if you need an opinion on what is worth doing before listing.</p>
     `,
-    image: "/hero-house.png",
+    image: "/images/blog-heroes/december-2026/selling-inherited-house-connecticut-checklist.webp",
+    imageAlt: "Keys and a document folder in a family home entryway",
     category: "SELLING GUIDE",
     date: "2026-12-07",
     readTime: "4 MIN READ",
-    author: "Arek Wtulich",
-    authorRole: "Licensed CT Realtor & LGBTQ+ Community Advocate",
+    author: "",
+    authorRole: "",
+    contactAgentId: "arek",
   },
   {
     id: 85,
@@ -393,12 +411,14 @@ export const DECEMBER_2026_BLOGS: BlogPost[] = [
       <p>Imagine two parcels at $110,000. One fronts a road near utilities. The other needs an access review and an unknown length of utility extension. They may show the same price on a listing, but only one gives you a believable starting budget. Ask for written estimates where possible, and record unknowns as unknowns rather than entering zero.</p>
       <p>Before signing, talk with your attorney and agent about a due-diligence period that gives you time to get the answers your project depends on. If you cannot identify a likely location for the house, access, and wastewater plan, treat that as an unanswered question, not as a construction problem to sort out after closing. <a href="/contact">Contact GayRealEstateCT</a> to talk through a Connecticut property search.</p>
     `,
-    image: "/hero-house.png",
+    image: "/images/blog-heroes/december-2026/buying-vacant-land-connecticut-buildable-lot.webp",
+    imageAlt: "Open Connecticut land with a survey stake near a wooded edge",
     category: "BUYING GUIDE",
     date: "2026-12-07",
     readTime: "4 MIN READ",
-    author: "Arek Wtulich",
-    authorRole: "Licensed CT Realtor & LGBTQ+ Community Advocate",
+    author: "",
+    authorRole: "",
+    contactAgentId: "arek",
   },
   {
     id: 86,
@@ -417,12 +437,14 @@ export const DECEMBER_2026_BLOGS: BlogPost[] = [
       <p>Request any approvals and permits the seller already has, especially for work you can see from outside. Ask the town which records it can confirm and whether anything remains open. If an exterior renovation is essential to making the home work for you, talk with your agent and attorney about what must be known before the deal becomes binding. A casual conversation is not an approval.</p>
       <p>You do not have to decide on every future paint color before buying. Focus on the changes you need in the first year, then ask whether the timeline and budget still work if your original plan needs to change. Use our <a href="/blog/home-inspections-connecticut-lgbtq-buyers">home inspection guide</a> for the separate question of what the house needs now. <a href="/contact">Contact GayRealEstateCT</a> to discuss a property you are considering.</p>
     `,
-    image: "/hero-house.png",
+    image: "/images/blog-heroes/december-2026/buying-home-local-historic-district-connecticut.webp",
+    imageAlt: "Historic clapboard home with sash windows and original trim",
     category: "BUYING GUIDE",
     date: "2026-12-07",
     readTime: "4 MIN READ",
-    author: "Arek Wtulich",
-    authorRole: "Licensed CT Realtor & LGBTQ+ Community Advocate",
+    author: "",
+    authorRole: "",
+    contactAgentId: "arek",
   },
   {
     id: 87,
@@ -441,12 +463,14 @@ export const DECEMBER_2026_BLOGS: BlogPost[] = [
       <p>Have your attorney and closing team reconcile deposits, prepaid rent, keys, maintenance records, and the change-of-ownership notice process. Ask for a clear record of what was transferred and who will handle questions after closing. Connecticut’s <a href="https://www.cga.ct.gov/current/pub/chap_831.htm#sec_47a-21">security deposit statute</a> includes provisions that can matter when ownership changes; ask your attorney how they apply to this transaction.</p>
       <p>If the lease, payment history, and seller’s explanation disagree, resolve the difference before counting on the income. If you plan to occupy one of the units and its timing is uncertain, make an alternate housing plan or reconsider whether the property fits. For the bigger budgeting picture, see our <a href="/blog/house-hacking-multi-family-connecticut-lgbtq">Connecticut multifamily guide</a>. <a href="/contact">Contact GayRealEstateCT</a> to talk about a property you’re evaluating.</p>
     `,
-    image: "/hero-house.png",
+    image: "/images/blog-heroes/december-2026/buying-tenant-occupied-multifamily-connecticut.webp",
+    imageAlt: "Two-family house with two separate entrances",
     category: "BUYING GUIDE",
     date: "2026-12-07",
     readTime: "4 MIN READ",
-    author: "Arek Wtulich",
-    authorRole: "Licensed CT Realtor & LGBTQ+ Community Advocate",
+    author: "",
+    authorRole: "",
+    contactAgentId: "arek",
   },
   {
     id: 80,
@@ -517,12 +541,14 @@ export const DECEMBER_2026_BLOGS: BlogPost[] = [
       <p><strong>Sources and related reading: </strong><a href="https://cga.ct.gov/current/pub/chap_223.htm#sec_12-494">Connecticut’s real estate conveyance tax statute</a>; <a href="https://www.westhartfordct.gov/town-departments/townl-clerk/land-records">West Hartford Town Clerk: local conveyance tax</a>; <a href="/blog/selling-home-connecticut-lgbtq">Connecticut seller guide</a></p>
       <p><a href="/contact">Contact GayRealEstateCT</a> to talk through your Connecticut move.</p>
     `,
-    image: "/hero-house.png",
+    image: "/images/blog-heroes/december-2026/west-hartford-home-sale-net-proceeds.webp",
+    imageAlt: "House keys and a calculator on a table",
     category: "SELLING GUIDE",
     date: "2026-12-07",
     readTime: "4 MIN READ",
-    author: "Arek Wtulich",
-    authorRole: "Licensed CT Realtor & LGBTQ+ Community Advocate",
+    author: "",
+    authorRole: "",
+    contactAgentId: "arek",
   },
   {
     id: 81,
@@ -550,12 +576,14 @@ export const DECEMBER_2026_BLOGS: BlogPost[] = [
       <p>Related reading: <a href="/blog/connecticut-seller-disclosure-form-buyers">Connecticut seller disclosure guide</a>.</p>
       <p><a href="/contact">Contact GayRealEstateCT</a> to talk through your Connecticut move.</p>
     `,
-    image: "/hero-house.png",
+    image: "/images/blog-heroes/december-2026/buying-house-flood-zone-connecticut.webp",
+    imageAlt: "Connecticut house on a wooded lot near a river",
     category: "BUYING GUIDE",
     date: "2026-12-07",
     readTime: "5 MIN READ",
-    author: "Arek Wtulich",
-    authorRole: "Licensed CT Realtor & LGBTQ+ Community Advocate",
+    author: "",
+    authorRole: "",
+    contactAgentId: "arek",
   },
   {
     id: 82,
@@ -582,12 +610,14 @@ export const DECEMBER_2026_BLOGS: BlogPost[] = [
       <p><strong>Sources and related reading: </strong><a href="https://portal.ct.gov/deep/energy/energy-price-and-supply-information/">Connecticut DEEP: energy price surveys</a>; <a href="https://portal.ct.gov/dcp/knowledge-base/articles/consumer-topics/home-heating-oil/contract-types">Connecticut DCP: home heating oil contract types</a>; <a href="https://portal.ct.gov/dcp/knowledge-base/articles/consumer-topics/home-heating-oil/before-you-buy">Connecticut DCP: before buying heating oil</a>; <a href="/blog/underground-oil-tanks-connecticut-home-buyers">GayRealEstateCT: underground oil tank guide</a></p>
       <p><a href="/contact">Contact GayRealEstateCT</a> to talk through your Connecticut move.</p>
     `,
-    image: "/hero-house.png",
+    image: "/images/blog-heroes/december-2026/oil-heat-running-cost-connecticut-home-buyers.webp",
+    imageAlt: "Residential oil boiler and piping in a basement",
     category: "BUYING GUIDE",
     date: "2026-12-07",
     readTime: "5 MIN READ",
-    author: "Arek Wtulich",
-    authorRole: "Licensed CT Realtor & LGBTQ+ Community Advocate",
+    author: "",
+    authorRole: "",
+    contactAgentId: "arek",
   },
   {
     id: 83,
@@ -636,11 +666,13 @@ export const DECEMBER_2026_BLOGS: BlogPost[] = [
       <p><strong>Sources and related reading: </strong><a href="https://www.firstchoicerealtyne.com/property-search/detail/192/24192842/94-lancaster-rd-west-hartford-ct-06119/">Closed sale: 94 Lancaster Road</a>; <a href="https://www.trulia.com/home/45-northwoods-rd-farmington-ct-06032-59070362">Closed sale: 45 Northwoods Road</a>; <a href="https://smartmls-public.stats.showingtime.com/docs/lmu/x/WestHartford?src=page">SmartMLS: West Hartford market report</a>; <a href="https://smartmls-public.stats.showingtime.com/docs/lmu/x/Farmington?src=map">SmartMLS: Farmington market report</a>; <a href="https://www.cttransit.com/schedules">CTtransit routes and schedules</a>; <a href="/blog/connecticut-property-taxes-by-town">Connecticut property-tax guide</a></p>
       <p><a href="/contact">Contact GayRealEstateCT</a> to talk through your Connecticut move.</p>
     `,
-    image: "/west-hartford-lgbtq-hero.jpg",
+    image: "/images/blog-heroes/december-2026/west-hartford-vs-farmington-525k-home-budget.webp",
+    imageAlt: "Two different New England home styles on a leafy street",
     category: "BUYING GUIDE",
     date: "2026-12-07",
     readTime: "5 MIN READ",
-    author: "Arek Wtulich",
-    authorRole: "Licensed CT Realtor & LGBTQ+ Community Advocate",
+    author: "",
+    authorRole: "",
+    contactAgentId: "arek",
   },
 ];
