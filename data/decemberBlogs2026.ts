@@ -69,4 +69,110 @@ export const DECEMBER_2026_BLOGS: BlogPost[] = [
     author: "Arek Wtulich",
     authorRole: "Licensed CT Realtor & LGBTQ+ Community Advocate",
   },
+  {
+    id: 74,
+    slug: "new-britain-ct-home-price-comparison",
+    title: "What $325,000 vs. $440,000 Bought in New Britain, CT",
+    excerpt: "Compare two closed New Britain, Connecticut sales at $325,000 and $440,000, with an example of how the price gap changes the monthly payment.",
+    seoKeywords: "New Britain CT home prices, what can I buy in New Britain CT, New Britain home price comparison",
+    content: `
+      <p><strong>September 2026 backfill</strong></p>
+      <p class="lead-paragraph">Two homes sold in New Britain in the same month, both with three bedrooms, but their prices were $115,000 apart. What does that gap mean for a buyer? The second bathroom is one visible difference. The bigger question is whether the higher payment buys a change you’ll feel enough to justify it.</p>
+      <h2>The two sales</h2>
+      <div class="overflow-x-auto" tabindex="0" role="region" aria-label="Article comparison table"><table>
+      <thead>
+      <tr>
+      <th scope="col"><strong>October 2026 closed sale</strong></th>
+      <th scope="col"><strong>Alexander Road</strong></th>
+      <th scope="col"><strong>Marlin Road</strong></th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td>Sale price</td>
+      <td>$325,000</td>
+      <td>$440,000</td>
+      </tr>
+      <tr>
+      <td>Bedrooms</td>
+      <td>3</td>
+      <td>3</td>
+      </tr>
+      <tr>
+      <td>Bathrooms</td>
+      <td>1</td>
+      <td>2</td>
+      </tr>
+      <tr>
+      <td>20% down, illustration</td>
+      <td>$65,000</td>
+      <td>$88,000</td>
+      </tr>
+      <tr>
+      <td>Illustrative loan amount</td>
+      <td>$260,000</td>
+      <td>$352,000</td>
+      </tr>
+      <tr>
+      <td>Monthly principal and interest</td>
+      <td>About $1,643</td>
+      <td>About $2,225</td>
+      </tr>
+      </tbody>
+      </table></div>
+      <p>Source: <a href="https://www.ruthminer.com/homes-for-sale/141-Alexander-Road-New-Britain-CT-06053-439533490">141 Alexander Road, SmartMLS listing via Ruth Miner</a> and <a href="https://www.raveis.com/eprop/24200577/20-marlin-road-new-britain-ct-06053">20 Marlin Road, William Raveis listing</a>. Closed prices also appear in the <a href="https://www.raveis.com/agent/propertylist/AgnesArekTeam/20010/sold">Agnes + Arek team’s sold listings</a>. The mortgage examples assume a 30-year fixed loan at 6.5%, not a current rate quote. They exclude taxes, insurance, association dues, utilities, repairs, and closing costs.</p>
+      <h2>What the higher price changes</h2>
+      <p>Under these assumptions, the more expensive home requires $23,000 more upfront for the down payment and about $582 more a month in principal and interest. That’s roughly $7,000 more a year before you compare property taxes and the other costs. If you’re stretching your budget, write down what you’re buying with that extra room in the payment. Is it a layout that works better for a shared household? A shorter commute? A second bathroom that solves an everyday problem?</p>
+      <p>Then work the other direction. The lower price gives you more room in the budget, but don’t assume the full difference becomes savings. Ask what work a home needs and how soon it needs doing. If you’re considering changes to the layout, price the work and check what’s feasible rather than assuming it will be easy or cheap.</p>
+      <h2>How to compare your own shortlist</h2>
+      <ul>
+      <li>Check usable space, not just the bedroom count. Think through morning routines, guests, storage, working from home, and what a shared household needs to function.</li>
+      <li>Get the actual property-tax bill and an insurance quote for each address. The price difference alone does not tell you either bill.</li>
+      <li>Ask for the age and condition of major systems and get written quotes for any near-term repairs you’re counting on.</li>
+      <li>Compare cash left after closing and the monthly budget after the payment. A house can pass one test and fail the other.</li>
+      </ul>
+      <p>These are two examples, not a market average or evidence that a second bathroom accounts for the price gap. Use them as a way to compare homes, not as a prediction of what’s available today. Once you have two actual listings, use our <a href="/blog/connecticut-closing-costs">Connecticut closing-cost guide</a> to compare the cash you’d need to buy each one.</p>
+      <p>Related reading: <a href="/blog/connecticut-property-taxes-by-town">Connecticut property taxes by town</a>.</p>
+      <p><a href="/contact">Contact GayRealEstateCT</a> to talk through your Connecticut move.</p>
+    `,
+    image: "/hero-house.png",
+    category: "BUYING GUIDE",
+    date: "2026-12-15",
+    readTime: "3 MIN READ",
+    author: "Arek Wtulich",
+    authorRole: "Licensed CT Realtor & LGBTQ+ Community Advocate",
+  },
+  {
+    id: 75,
+    slug: "west-hartford-building-permits-home-buyers",
+    title: "How to Check Building Permits Before Buying in West Hartford",
+    excerpt: "Check West Hartford permit records for a finished basement, addition or remodel before you make an offer.",
+    seoKeywords: "West Hartford building permits, West Hartford permit search, how to check permits on a house",
+    content: `
+      <p><strong>September 2026 backfill</strong></p>
+      <p class="lead-paragraph">The listing says the basement is finished. It looks good, and there’s even a bathroom. Before you count it as space you can use the way you want, check what the town has on file. A listing photo can show you the new tile. It can’t tell you whether the plumbing was inspected or whether the town approved a room as a bedroom.</p>
+      <p>In West Hartford, start with the town’s CityView portal. Search the exact address, look at what work each permit covers, and check whether the town shows a final inspection or other sign-off. If the story still doesn’t make sense, ask the Building Department what the record means. A missing entry is a question to ask, not a reason to assume the worst.</p>
+      <h2>1. Search the address, then read the work description</h2>
+      <p>Open West Hartford’s CityView portal and choose “Search for a Property.” Try the street number and street name if you don’t get a match the first time. Look for the property’s permit history and write down the permit numbers and dates that seem to match the work you saw. If the house has a unit number, check that you’re looking at the right unit. The town also points to a Public Documents portal for additional historical permits.</p>
+      <p>Read the description rather than stopping at the first result. A permit for a water heater doesn’t tell you whether someone added a basement bathroom. A permit for electrical work may cover only that part of a larger job. Start with the things that matter to your decision: an addition, a converted garage, or rooms downstairs that you plan to use every day.</p>
+      <h2>2. Ask whether the work was signed off</h2>
+      <p>Finding a permit is useful, but it doesn’t tell you everything by itself. Look for an inspection result or a record that shows the work was completed and accepted for the scope described. If a status looks open, incomplete or unclear, ask the town which inspections were recorded and what, if anything, is still outstanding. Different records can use different labels, so don’t guess from the color of a status badge or how old the permit is.</p>
+      <p>Imagine a seller tells you the basement was finished around 2018. You find a permit for wiring around that time but nothing that clearly describes the new bathroom. A good next question is: “Do you have a permit number or final inspection record for the bathroom?” If they don’t, ask the town to check the address and approximate year. The answer might be an older record, work that didn’t match the listing description, or something still unresolved. The goal is to learn which.</p>
+      <h2>3. Tell your inspector what you’re planning to use</h2>
+      <p>The town records and your home inspection answer different questions. The records show what the town has documented. Your inspector checks the condition of what’s there now. If you expect a downstairs room to be a bedroom, say that directly. Ask the inspector what they can tell you about exits, moisture and ventilation, and ask the town about any approvals you need to confirm. You’re better off asking one specific question than asking whether the basement is “fine.”</p>
+      <p>Do the same for a setup you need for work, a family member, or shared living. If that use is the reason you’re buying the house, don’t leave it as a detail to sort out after closing.</p>
+      <h2>4. Decide what needs to happen before you commit</h2>
+      <p>Once you know what’s missing, decide how much it matters. A record you can clear up with a short call isn’t the same as a whole addition whose use you can’t confirm. Ask your agent and Connecticut real-estate attorney whether to request more records, additional inspections or a clear agreement about who will handle any outstanding item and by when. If you’re already under contract, check your deadlines before waiting for an answer.</p>
+      <p>Keep a short record for each house: what work you saw, which permit might cover it, what’s still unconfirmed, and who’s checking it. If all you have is “seller says permitted,” you’re not at the end of the check yet.</p>
+      <p>If a West Hartford home has a finished basement or an addition that’s driving your decision, bring Arek the address and what you plan to use the space for. That’s enough to pin down the first question to ask before you write an offer.</p>
+      <p><strong>Sources and related reading: </strong><a href="https://cv.westhartfordct.gov/CityViewPortal/">Town of West Hartford: CityView property and permit search</a>; <a href="https://www.westhartfordct.gov/town-departments/building/permits">Town of West Hartford: permits and historical records</a>; <a href="/blog/home-inspections-connecticut-lgbtq-buyers">GayRealEstateCT: Connecticut home inspection guide</a>; <a href="/blog/connecticut-seller-disclosure-form-buyers">GayRealEstateCT: seller disclosure guide</a></p>
+      <p><a href="/contact">Contact GayRealEstateCT</a> to talk through your Connecticut move.</p>
+    `,
+    image: "/west-hartford-lgbtq-hero.jpg",
+    category: "BUYING GUIDE",
+    date: "2026-12-18",
+    readTime: "5 MIN READ",
+    author: "Arek Wtulich",
+    authorRole: "Licensed CT Realtor & LGBTQ+ Community Advocate",
+  },
 ];

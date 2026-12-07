@@ -1620,6 +1620,30 @@ export const BLOG_META: EdgeBlogMeta[] = [
     "faq": []
   },
   {
+    "slug": "new-britain-ct-home-price-comparison",
+    "title": "What $325,000 vs. $440,000 Bought in New Britain, CT",
+    "excerpt": "Compare two closed New Britain, Connecticut sales at $325,000 and $440,000, with an example of how the price gap changes the monthly payment.",
+    "image": "/hero-house.png",
+    "category": "BUYING GUIDE",
+    "date": "2026-12-15",
+    "author": "Arek Wtulich",
+    "authorRole": "Licensed CT Realtor & LGBTQ+ Community Advocate",
+    "seoKeywords": "New Britain CT home prices, what can I buy in New Britain CT, New Britain home price comparison",
+    "faq": []
+  },
+  {
+    "slug": "west-hartford-building-permits-home-buyers",
+    "title": "How to Check Building Permits Before Buying in West Hartford",
+    "excerpt": "Check West Hartford permit records for a finished basement, addition or remodel before you make an offer.",
+    "image": "/west-hartford-lgbtq-hero.jpg",
+    "category": "BUYING GUIDE",
+    "date": "2026-12-18",
+    "author": "Arek Wtulich",
+    "authorRole": "Licensed CT Realtor & LGBTQ+ Community Advocate",
+    "seoKeywords": "West Hartford building permits, West Hartford permit search, how to check permits on a house",
+    "faq": []
+  },
+  {
     "slug": "connecticut-radon-testing-home-buyers",
     "title": "Connecticut Radon Testing When Buying a Home: Costs, Results & Next Steps",
     "excerpt": "Buying a home in Connecticut? Learn when to test for radon, how to read the results, what mitigation involves, and how to protect your deal.",
