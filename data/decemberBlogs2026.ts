@@ -9,7 +9,6 @@ export const DECEMBER_2026_BLOGS: BlogPost[] = [
     excerpt: "Learn what records to ask for, when to bring in a structural engineer, and how to handle uncertainty before making an offer.",
     seoKeywords: "connecticut crumbling foundations, buying a house with a crumbling foundation, Connecticut foundation inspection",
     content: `
-      <p><strong>September 2026 backfill</strong></p>
       <p class="lead-paragraph">If a Connecticut home is on your shortlist and you’re worried about the foundation, ask for records early. Photos and a seller’s description can give you questions to ask, but they can’t tell you whether concrete contains pyrrhotite or whether a foundation needs replacement.</p>
       <p>Connecticut’s <a href="https://portal.ct.gov/doh/doh-1/programs/crumbling-foundations">Department of Housing</a> and <a href="https://portal.ct.gov/deep/geology/pyrrhotite-and-crumbling-concrete">state geological survey</a> explain the problem and point to state resources. Pyrrhotite is a mineral that can contribute to concrete deterioration under certain conditions. Not every crack is evidence of that problem, and a basement with no obvious cracks isn’t a substitute for records or professional advice.</p>
       <h2>Before you make an offer</h2>
@@ -42,7 +41,6 @@ export const DECEMBER_2026_BLOGS: BlogPost[] = [
     excerpt: "A step-by-step guide to handling keys, property prep, signing and closing when you no longer live in Connecticut.",
     seoKeywords: "selling a Connecticut house from out of state, sell a house remotely in Connecticut",
     content: `
-      <p><strong>September 2026 backfill</strong></p>
       <p class="lead-paragraph">If you’ve already moved out of Connecticut, selling the old house starts with a practical question: who has the keys, and who can get there when something needs doing? You may be able to handle much of the sale from where you live now. Don’t assume that means every signature can be done online. Ask your Connecticut real-estate attorney how they’ll handle the closing before you set a date.</p>
       <p>The plan below works backward from closing. The stages aren’t fixed weeks; a repair, a buyer’s financing or a delay getting paperwork can change the order.</p>
       <h2>Before listing: choose one local point of contact</h2>
@@ -76,7 +74,6 @@ export const DECEMBER_2026_BLOGS: BlogPost[] = [
     excerpt: "Compare two closed New Britain, Connecticut sales at $325,000 and $440,000, with an example of how the price gap changes the monthly payment.",
     seoKeywords: "New Britain CT home prices, what can I buy in New Britain CT, New Britain home price comparison",
     content: `
-      <p><strong>September 2026 backfill</strong></p>
       <p class="lead-paragraph">Two homes sold in New Britain in the same month, both with three bedrooms, but their prices were $115,000 apart. What does that gap mean for a buyer? The second bathroom is one visible difference. The bigger question is whether the higher payment buys a change you’ll feel enough to justify it.</p>
       <h2>The two sales</h2>
       <div class="overflow-x-auto" tabindex="0" role="region" aria-label="Article comparison table"><table>
@@ -149,7 +146,6 @@ export const DECEMBER_2026_BLOGS: BlogPost[] = [
     excerpt: "Check West Hartford permit records for a finished basement, addition or remodel before you make an offer.",
     seoKeywords: "West Hartford building permits, West Hartford permit search, how to check permits on a house",
     content: `
-      <p><strong>September 2026 backfill</strong></p>
       <p class="lead-paragraph">The listing says the basement is finished. It looks good, and there’s even a bathroom. Before you count it as space you can use the way you want, check what the town has on file. A listing photo can show you the new tile. It can’t tell you whether the plumbing was inspected or whether the town approved a room as a bedroom.</p>
       <p>In West Hartford, start with the town’s CityView portal. Search the exact address, look at what work each permit covers, and check whether the town shows a final inspection or other sign-off. If the story still doesn’t make sense, ask the Building Department what the record means. A missing entry is a question to ask, not a reason to assume the worst.</p>
       <h2>1. Search the address, then read the work description</h2>
@@ -182,7 +178,6 @@ export const DECEMBER_2026_BLOGS: BlogPost[] = [
     excerpt: "Compare Stamford, South Norwalk and Fairfield–Black Rock station access with a commute test that starts at the actual home.",
     seoKeywords: "Stamford train station parking, Stamford commute to NYC, Connecticut Metro-North commuter parking",
     content: `
-      <p><strong>October 2026 backfill</strong></p>
       <p class="lead-paragraph">Two Connecticut homes can have the same train ride to Grand Central and very different commutes. One lets you walk to the platform. The other means driving, finding a garage space, and crossing to the right platform before the train leaves. Before you make an offer based on a commute, try the parts that a timetable doesn’t show.</p>
       <h2>Which station would you actually use?</h2>
       <p>Don’t assume the closest station on a map is your best option. Try the trip at the hour you’d normally leave and check how you’d get home on a late evening. Use <a href="https://www.mta.info/schedules/metro-north">Metro-North’s schedules</a> for the actual weekday trains you’re considering, and check parking with the operator rather than relying on a listing’s commute estimate.</p>
@@ -240,7 +235,6 @@ export const DECEMBER_2026_BLOGS: BlogPost[] = [
     excerpt: "Compare selling first, buying first and lining up both closings, with practical examples of the cash and timing trade-offs.",
     seoKeywords: "sell before buying Connecticut, buy or sell first Connecticut, coordinate buying and selling a home",
     content: `
-      <p><strong>October 2026 backfill</strong></p>
       <p class="lead-paragraph">If you need the money from your current home to buy the next one, selling first is usually the simpler plan to budget for. Buying first can make the move easier if you can afford both homes for longer than you expect. Closing on both homes the same day sounds like the best of both worlds, but it leaves you less room when something slips.</p>
       <p>You don’t need to pick the order by guessing how fast the market will move. Start with what cash you can use today, what you need from the sale, and where you could stay if the dates don’t line up.</p>
       <h2>Option 1: sell first so you know what you can spend</h2>
@@ -273,7 +267,6 @@ export const DECEMBER_2026_BLOGS: BlogPost[] = [
     excerpt: "Find out when a sewer scope is useful, how it differs from a standard inspection, and what to do with the results.",
     seoKeywords: "sewer scope inspection Connecticut, sewer camera inspection for home buyers, sewer scope before buying a home",
     content: `
-      <p><strong>October 2026 backfill</strong></p>
       <p class="lead-paragraph">An older Connecticut house can look great inside while the pipe carrying wastewater away from it is still an unknown. If you’re deciding whether to pay for a sewer scope, first confirm the home is connected to public sewer, what the inspection would cover, and who is responsible for the section being checked. Those answers tell you whether the test will help you decide.</p>
       <h2>What a sewer scope does, and what it doesn’t</h2>
       <p>A sewer scope uses a camera to look inside an accessible section of sewer line. It is not the same as turning on fixtures during a standard inspection. Ask the inspector how they’ll access the line, how far they expect to reach, and whether you’ll get video, a written explanation, and an approximate location for any concern. A report that stops short should tell you where it stopped and why.</p>
@@ -323,7 +316,6 @@ export const DECEMBER_2026_BLOGS: BlogPost[] = [
     excerpt: "Use this buyer checklist to document unfinished repairs and get clear guidance before closing.",
     seoKeywords: "final walk-through checklist, seller did not complete repairs, Connecticut closing walk-through",
     content: `
-      <p><strong>October 2026 backfill</strong></p>
       <p class="lead-paragraph">You walk in the day before closing and the basement repair you expected to see looks untouched. Before you decide what it means, pull up the signed repair agreement and compare the property with what was actually promised. If the work is missing, incomplete, or different, document what you can see and call your agent and closing attorney before proceeding.</p>
       <h2>Bring these three things to the walk-through</h2>
       <ul>
@@ -363,7 +355,6 @@ export const DECEMBER_2026_BLOGS: BlogPost[] = [
     excerpt: "Before paying for a cleanout or promising a closing date, find out who can sell the house, who is carrying its costs, and what to do first.",
     seoKeywords: "selling an inherited house in Connecticut, inherited house CT what to do, selling estate property Connecticut",
     content: `
-      <p><strong>November 2026 backfill</strong></p>
       <p class="lead-paragraph">Before you pay for a cleanout or set a closing date, ask the estate attorney who can sign for the house and whether any approval is still needed. Then work out what it costs to keep the house for another month. Those two answers will shape your listing plan more than a fresh coat of paint.</p>
       <h2>1. Find out who can say yes to a sale</h2>
       <p>Start with the deed and estate paperwork. Make a single folder for the deed, tax bill, loan statements, insurance policy, and any court appointment or other estate documents you already have. Give the attorney the property address and tell them who is named on the deed and who is living there. The <a href="https://www.ctprobate.gov/trusts-estates">Connecticut Probate Courts’ estate resources</a> are a starting point, not a substitute for reviewing how this house was owned.</p>
@@ -389,7 +380,6 @@ export const DECEMBER_2026_BLOGS: BlogPost[] = [
     excerpt: "Check the parcel, access, wetlands, utilities, and space for the home you actually want before you commit to a vacant lot.",
     seoKeywords: "buying vacant land in Connecticut, is this lot buildable Connecticut, Connecticut land purchase checklist",
     content: `
-      <p><strong>November 2026 backfill</strong></p>
       <p class="lead-paragraph">Before you buy a vacant Connecticut lot, ask whether your actual house, driveway, and utilities can fit on the usable part of the parcel. An old listing that calls it a building lot, or a map that shows plenty of acreage, does not answer that question.</p>
       <h2>Start with a parcel number and a rough sketch</h2>
       <p>Get the assessor’s parcel number, the deed and any available survey or recorded plans. Sketch the house footprint, parking, and access you would need. Bring the sketch to the town zoning office and ask what use is allowed and what setbacks, frontage, or other local rules affect this specific plan. Write down who answered, what records they relied on, and what still needs a formal application. The state’s <a href="https://portal.ct.gov/deep/landscape-stewardship/land-use-regulation/who-regulates-land-use-in-connecticut">land-use overview</a> explains how different approvals can involve different offices.</p>
@@ -417,7 +407,6 @@ export const DECEMBER_2026_BLOGS: BlogPost[] = [
     excerpt: "Find out whether a house is locally designated and what to ask about replacement windows, exterior changes, and the town’s review process.",
     seoKeywords: "buying a house in a historic district Connecticut, Connecticut historic district exterior changes, certificate of appropriateness homebuyer",
     content: `
-      <p><strong>November 2026 backfill</strong></p>
       <p class="lead-paragraph">If your offer depends on replacing the windows or adding a porch, find out whether the house is in a local historic district before you rely on a contractor’s estimate. A listing that calls a house historic does not tell you which town rules apply to the address.</p>
       <h2>First, check the address rather than the listing’s description</h2>
       <p>Ask the town for the district map and any locally designated property records. Give the office the exact street address and parcel number. Connecticut’s <a href="https://portal.ct.gov/DECD/Content/Historic-Preservation/01_Programs_Services/Municipal-Programs/Local-Historic-District-and-Commission-Training">State Historic Preservation Office</a> explains local district and property designations. A National Register listing and local designation are not interchangeable; ask which designation applies and what it means for the work you want to do.</p>
@@ -442,7 +431,6 @@ export const DECEMBER_2026_BLOGS: BlogPost[] = [
     excerpt: "Match leases, recent rent records, deposits and the actual status of each unit before you count on rent or plan to move in.",
     seoKeywords: "buying tenant occupied property Connecticut, buying a two family with tenants CT, tenant occupied duplex closing checklist",
     content: `
-      <p><strong>November 2026 backfill</strong></p>
       <p class="lead-paragraph">When you buy a Connecticut two-family with tenants, confirm exactly what you would take over on closing day. A listing showing rent from both units, or describing one as available soon, is not enough to build your budget or book a move.</p>
       <h2>Make a two-row checklist: one row for each unit</h2>
       <p>Ask through the seller or listing agent for the signed lease and amendments, recent rent payments, deposit records, and any written notices, agreements, or open issues. Ask your attorney what documents can appropriately be shared and how to verify the terms. Don’t collect unnecessary personal information or approach tenants yourself without coordination.</p>
@@ -467,7 +455,6 @@ export const DECEMBER_2026_BLOGS: BlogPost[] = [
     excerpt: "Use a worked West Hartford sale to estimate what you may keep after the mortgage payoff, selling costs and buyer credits.",
     seoKeywords: "West Hartford seller net proceeds, how much will I net selling my house in West Hartford, West Hartford home selling costs",
     content: `
-      <p><strong>December 2026 batch</strong></p>
       <p class="lead-paragraph">A $600,000 sale in West Hartford could leave you with about $272,500 after paying off your mortgage and covering the costs of selling. That’s one example, not a quote. It assumes you owe $290,000 on the house. If you owe more or spend more getting the house ready, you’ll keep less.</p>
       <p>The number you keep is called your net proceeds. It’s the number to use if you’re working out whether you can buy another home, take time between moves, or sell without doing a renovation first.</p>
       <h2>A $600,000 sale, line by line</h2>
@@ -544,7 +531,6 @@ export const DECEMBER_2026_BLOGS: BlogPost[] = [
     excerpt: "Before you make an offer, look up the address on the FEMA map, ask about past water damage and get a flood insurance quote.",
     seoKeywords: "buying a house in a flood zone Connecticut, Connecticut flood map home buyers, Connecticut flood insurance before closing",
     content: `
-      <p><strong>December 2026 batch</strong></p>
       <p class="lead-paragraph">If you like a Connecticut home near a river, pond or the shoreline, look up the exact address before you set your offer price. Then ask two people for two different answers: your lender can tell you whether flood insurance is required for your loan, and an insurance agent can tell you what coverage for that home would cost.</p>
       <p>Even if the home is nowhere near a river, it’s still worth asking about water. A flood map won’t tell you what the seller saw in the basement during the last heavy rain. You need both the map and the story of the property.</p>
       <h2>Start with the address, not a town-wide map</h2>
@@ -578,7 +564,6 @@ export const DECEMBER_2026_BLOGS: BlogPost[] = [
     excerpt: "Estimate heating-oil bills from a full year of deliveries and an address-specific quote before you buy a Connecticut home.",
     seoKeywords: "buying a house with oil heat Connecticut, heating oil running cost Connecticut, heating oil gallons before buying",
     content: `
-      <p><strong>December 2026 batch</strong></p>
       <p class="lead-paragraph">If you’re looking at a Connecticut home with oil heat, ask for the last 12 months of deliveries before you decide what it costs to live there. You want to know the number of gallons delivered, not just the size of the seller’s last bill. Once you have the gallons, get a price from a dealer for that address and work out a rough annual fuel budget.</p>
       <p>Heating oil isn’t a reason to rule out a house. But a sunny showing in October won’t tell you what it costs to keep that house warm in January.</p>
       <h2>Ask for a full year of oil deliveries</h2>
@@ -611,7 +596,6 @@ export const DECEMBER_2026_BLOGS: BlogPost[] = [
     excerpt: "Two closed sales show what a roughly $525,000 budget can buy in West Hartford or Farmington and what to compare on your own tours.",
     seoKeywords: "West Hartford vs Farmington housing, West Hartford vs Farmington homebuyers, $525000 home budget Greater Hartford",
     content: `
-      <p><strong>December 2026 batch</strong></p>
       <p class="lead-paragraph">With around $525,000 to spend, you don’t have to choose between West Hartford and Farmington before you start looking. Two recent sales show why. A three-bedroom in West Hartford sold for $510,000. A four-bedroom in Farmington sold for $525,000. Same ballpark, different layouts. The next question is whether the extra room or a different location would make a bigger difference in your week.</p>
       <h2>Two homes that actually sold</h2>
       <div class="overflow-x-auto" tabindex="0" role="region" aria-label="Article comparison table"><table>
