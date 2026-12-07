@@ -1596,6 +1596,30 @@ export const BLOG_META: EdgeBlogMeta[] = [
     ]
   },
   {
+    "slug": "connecticut-crumbling-foundations-home-buyers",
+    "title": "Buying a Connecticut Home? How to Check for a Crumbling Foundation",
+    "excerpt": "Learn what records to ask for, when to bring in a structural engineer, and how to handle uncertainty before making an offer.",
+    "image": "/hero-house.png",
+    "category": "BUYING GUIDE",
+    "date": "2026-12-08",
+    "author": "Arek Wtulich",
+    "authorRole": "Licensed CT Realtor & LGBTQ+ Community Advocate",
+    "seoKeywords": "connecticut crumbling foundations, buying a house with a crumbling foundation, Connecticut foundation inspection",
+    "faq": []
+  },
+  {
+    "slug": "selling-connecticut-house-from-out-of-state",
+    "title": "How to Sell Your Connecticut House When You’ve Moved Out of State",
+    "excerpt": "A step-by-step guide to handling keys, property prep, signing and closing when you no longer live in Connecticut.",
+    "image": "/hero-house.png",
+    "category": "SELLING GUIDE",
+    "date": "2026-12-11",
+    "author": "Arek Wtulich",
+    "authorRole": "Licensed CT Realtor & LGBTQ+ Community Advocate",
+    "seoKeywords": "selling a Connecticut house from out of state, sell a house remotely in Connecticut",
+    "faq": []
+  },
+  {
     "slug": "connecticut-radon-testing-home-buyers",
     "title": "Connecticut Radon Testing When Buying a Home: Costs, Results & Next Steps",
     "excerpt": "Buying a home in Connecticut? Learn when to test for radon, how to read the results, what mitigation involves, and how to protect your deal.",
@@ -1918,7 +1942,7 @@ export const AGENT_META: Record<string, EdgeAgentMeta> = {
     "title": "CT Realtor | William Raveis",
     "tagline": "Your dedicated advocate for inclusive home buying, selling or investing.",
     "image": "/images/Arek_Alt_1.jpg",
-    "bio": "Arek Wtulich is a full-time, licensed CT Realtor who proudly serves the LGBTQ+ community and allies with enthusiasm, integrity, and a deeply personal approach to real estate. Since 2020, Arek has helped buyers and sellers across the state turn their housing goals into reality, with a special passion for guiding first-time homebuyers through what can often feel like an emotional and overwhelming process. His clients know him for his optimism, clear communication, and ability to create a calm, empowering experience from the first showing to the closing table.\n\nArek's dedication to excellence was recognized early in his career when he earned the Century 21 Quality Award in his first full year in the business. He believes that every client deserves not only expert market knowledge, but also a trusted advocate who understands the importance of feeling safe, seen, and supported, especially when making one of life's biggest financial and personal decisions.\n\nA passionate leader and advocate, Arek is deeply involved in both the real estate and LGBTQ+ communities. He served on the Board of Directors for the Tri-County Alliance of Realtors, where he was the 2025 Vice President. He is also a HYPE Ambassador with Hartford Young Professionals & Entrepreneurs and an active member of BNI Rocky Hill.",
+    "bio": "Arek Wtulich is a full-time, licensed CT Realtor who proudly serves the LGBTQ+ community and allies with enthusiasm, integrity, and a deeply personal approach to real estate. Since 2020, Arek has helped buyers and sellers across the state turn their housing goals into reality, with a special passion for guiding first-time homebuyers through what can often feel like an emotional and overwhelming process. His clients know him for his optimism, clear communication, and ability to create a calm, empowering experience from the first showing to the closing table.\n\nArek's dedication to excellence was recognized early in his career when he earned the Century 21 Quality Award in his first full year in the business. He believes that every client deserves not only expert market knowledge, but also a trusted advocate who understands the importance of feeling safe, seen, and supported, especially when making one of life's biggest financial and personal decisions.\n\nA passionate leader and advocate, Arek is deeply involved in both the real estate and LGBTQ+ communities. He served on the Board of Directors for the Tri-County Alliance of Realtors, where he was the 2025 Vice President. He is also a HYPE Ambassador with Hartford Young Professionals & Entrepreneurs and an active member of BNI Rocky Hill.\n\nBased in the Hartford area, Arek works with buyers and sellers across Hartford, Middlesex, New Haven, and Tolland Counties — from West Hartford, Newington, Rocky Hill, and Wethersfield to Glastonbury, New Britain, Berlin, Cromwell, Middletown, and Manchester. Whether you are a first-time buyer working through Connecticut down payment programs, a couple relocating from out of state, or an investor weighing a multi-family property, he builds a plan around your timeline and keeps every step — from pre-approval to the closing table — clear, calm, and low-stress.",
     "specialties": [
       "First-Time Homebuyers",
       "LGBTQ+ Relocation",
