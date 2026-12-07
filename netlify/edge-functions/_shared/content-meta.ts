@@ -1692,6 +1692,54 @@ export const BLOG_META: EdgeBlogMeta[] = [
     "faq": []
   },
   {
+    "slug": "west-hartford-home-sale-net-proceeds",
+    "title": "How Much Will I Net Selling My House in West Hartford?",
+    "excerpt": "Use a worked West Hartford sale to estimate what you may keep after the mortgage payoff, selling costs and buyer credits.",
+    "image": "/hero-house.png",
+    "category": "SELLING GUIDE",
+    "date": "2026-12-10",
+    "author": "Arek Wtulich",
+    "authorRole": "Licensed CT Realtor & LGBTQ+ Community Advocate",
+    "seoKeywords": "West Hartford seller net proceeds, how much will I net selling my house in West Hartford, West Hartford home selling costs",
+    "faq": []
+  },
+  {
+    "slug": "buying-house-flood-zone-connecticut",
+    "title": "Buying a House in a Flood Zone in Connecticut: What to Check Before You Offer",
+    "excerpt": "Before you make an offer, look up the address on the FEMA map, ask about past water damage and get a flood insurance quote.",
+    "image": "/hero-house.png",
+    "category": "BUYING GUIDE",
+    "date": "2026-12-17",
+    "author": "Arek Wtulich",
+    "authorRole": "Licensed CT Realtor & LGBTQ+ Community Advocate",
+    "seoKeywords": "buying a house in a flood zone Connecticut, Connecticut flood map home buyers, Connecticut flood insurance before closing",
+    "faq": []
+  },
+  {
+    "slug": "oil-heat-running-cost-connecticut-home-buyers",
+    "title": "Buying a House With Oil Heat in Connecticut: What Will It Cost to Run?",
+    "excerpt": "Estimate heating-oil bills from a full year of deliveries and an address-specific quote before you buy a Connecticut home.",
+    "image": "/hero-house.png",
+    "category": "BUYING GUIDE",
+    "date": "2026-12-23",
+    "author": "Arek Wtulich",
+    "authorRole": "Licensed CT Realtor & LGBTQ+ Community Advocate",
+    "seoKeywords": "buying a house with oil heat Connecticut, heating oil running cost Connecticut, heating oil gallons before buying",
+    "faq": []
+  },
+  {
+    "slug": "west-hartford-vs-farmington-525k-home-budget",
+    "title": "West Hartford vs. Farmington: What Does a $525,000 Budget Buy?",
+    "excerpt": "Two closed sales show what a roughly $525,000 budget can buy in West Hartford or Farmington and what to compare on your own tours.",
+    "image": "/west-hartford-lgbtq-hero.jpg",
+    "category": "BUYING GUIDE",
+    "date": "2026-12-29",
+    "author": "Arek Wtulich",
+    "authorRole": "Licensed CT Realtor & LGBTQ+ Community Advocate",
+    "seoKeywords": "West Hartford vs Farmington housing, West Hartford vs Farmington homebuyers, $525000 home budget Greater Hartford",
+    "faq": []
+  },
+  {
     "slug": "connecticut-radon-testing-home-buyers",
     "title": "Connecticut Radon Testing When Buying a Home: Costs, Results & Next Steps",
     "excerpt": "Buying a home in Connecticut? Learn when to test for radon, how to read the results, what mitigation involves, and how to protect your deal.",

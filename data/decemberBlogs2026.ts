@@ -356,4 +356,199 @@ export const DECEMBER_2026_BLOGS: BlogPost[] = [
     author: "Arek Wtulich",
     authorRole: "Licensed CT Realtor & LGBTQ+ Community Advocate",
   },
+  {
+    id: 80,
+    slug: "west-hartford-home-sale-net-proceeds",
+    title: "How Much Will I Net Selling My House in West Hartford?",
+    excerpt: "Use a worked West Hartford sale to estimate what you may keep after the mortgage payoff, selling costs and buyer credits.",
+    seoKeywords: "West Hartford seller net proceeds, how much will I net selling my house in West Hartford, West Hartford home selling costs",
+    content: `
+      <p class="lead-paragraph">A $600,000 sale in West Hartford could leave you with about $272,500 after paying off your mortgage and covering the costs of selling. That’s one example, not a quote. It assumes you owe $290,000 on the house. If you owe more or spend more getting the house ready, you’ll keep less.</p>
+      <p>The number you keep is called your net proceeds. It’s the number to use if you’re working out whether you can buy another home, take time between moves, or sell without doing a renovation first.</p>
+      <h2>A $600,000 sale, line by line</h2>
+      <div class="overflow-x-auto" tabindex="0" role="region" aria-label="Article comparison table"><table>
+      <thead>
+      <tr>
+      <th scope="col"><strong>What happens to the money</strong></th>
+      <th scope="col"><strong>Example</strong></th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td>The buyer pays</td>
+      <td>$600,000</td>
+      </tr>
+      <tr>
+      <td>You pay off the mortgage</td>
+      <td>−$290,000</td>
+      </tr>
+      <tr>
+      <td>State and town transfer taxes</td>
+      <td>−$6,000</td>
+      </tr>
+      <tr>
+      <td>Brokerage fee (example only)</td>
+      <td>−$24,000</td>
+      </tr>
+      <tr>
+      <td>Attorney and other closing costs (estimated)</td>
+      <td>−$1,500</td>
+      </tr>
+      <tr>
+      <td>Money you agree to give the buyer at closing</td>
+      <td>−$4,000</td>
+      </tr>
+      <tr>
+      <td>Repair you pay for before closing</td>
+      <td>−$2,000</td>
+      </tr>
+      <tr>
+      <td>Estimated amount you keep</td>
+      <td>$272,500</td>
+      </tr>
+      </tbody>
+      </table></div>
+      <p>This is an illustration, not a typical fee schedule. It leaves out other possible items, such as adjustments for prepaid property taxes or income taxes. Since the example counts a repair you paid for before closing, the amount you keep overall may differ from what’s wired to you on closing day.</p>
+      <h2>Where does the money go?</h2>
+      <p>There are three main places it goes: back to your lender, toward the bill for selling, and toward anything you’ve agreed to give the buyer. Treat them separately. That makes it easier to see what you can change and what you can’t.</p>
+      <p>Start with your lender. The balance in your mortgage app is a useful starting point, but it isn’t necessarily what you’ll owe on closing day. Ask for a payoff quote for the date you expect to close. If you borrowed separately against the house, ask about that loan too.</p>
+      <p>Next, allow for the cost of the sale. In the example below, Connecticut’s state transfer tax is 0.75% and West Hartford’s town tax is 0.25%. That’s $6,000 on this $600,000 sale. This example is for a standard, non-exempt residential sale; don’t assume that combined rate applies at every price. Ask your closing attorney for an estimate and use the amount you’ve agreed to pay your real estate brokerage. Brokerage fees are negotiable.</p>
+      <h2>The highest offer isn’t always the best one</h2>
+      <p>Say one buyer offers $600,000 but asks you to put $4,000 toward their costs. A second buyer offers $596,000 and asks for nothing. Both start at $596,000 after the credit. The amounts can still turn out differently because some costs are based on the sale price. The offers could also have different inspection terms or closing dates. If you’re buying another home, an offer that closes when you need it to may be more useful than a slightly higher one.</p>
+      <h2>Should you fix the house up before listing?</h2>
+      <p>Run the numbers both ways. Imagine you could sell for $590,000 as-is, or spend $8,000 on prep and sell for $600,000. The $10,000 bump is only $2,000 ahead before any extra selling costs or time. If the work delays the sale by a month, count what another month of owning the house would cost you. Ask your agent to show you recent comparable sales that explain why the work would be worth doing. If the evidence is weak, don’t spend just because the room looks dated.</p>
+      <h2>Work backward from your next move</h2>
+      <p>Write down what you need for the next closing, the movers, and a cash cushion. Then ask what you’d keep in a low, middle, and high sale scenario, not just the one you hope for. If only the high estimate makes your next move possible, you may want a cheaper plan or more time between closings.</p>
+      <h2>How offers affect the bottom line</h2>
+      <p>Before you accept an offer, compare the same five lines for each one: the price, any buyer credit, the repairs you’ve agreed to cover, the date you’ll close, and the amount you expect to keep. For a smaller example, if a buyer asks for a $2,000 credit instead of a repair, compare that with what the repair would actually cost. A credit might save you from arranging the work, but it still comes out of the money from the sale.</p>
+      <p>If you’re thinking about selling in West Hartford, bring Arek your rough mortgage payoff and the date you’d like to move. Start by comparing what you might keep if you sell as-is versus doing a short list of work first. That’s more useful than picking a list price before you know what you need the sale to do.</p>
+      <p><strong>Sources and related reading: </strong><a href="https://cga.ct.gov/current/pub/chap_223.htm#sec_12-494">Connecticut’s real estate conveyance tax statute</a>; <a href="https://www.westhartfordct.gov/town-departments/townl-clerk/land-records">West Hartford Town Clerk: local conveyance tax</a>; <a href="/blog/selling-home-connecticut-lgbtq">Connecticut seller guide</a></p>
+      <p><a href="/contact">Contact GayRealEstateCT</a> to talk through your Connecticut move.</p>
+    `,
+    image: "/hero-house.png",
+    category: "SELLING GUIDE",
+    date: "2026-12-10",
+    readTime: "4 MIN READ",
+    author: "Arek Wtulich",
+    authorRole: "Licensed CT Realtor & LGBTQ+ Community Advocate",
+  },
+  {
+    id: 81,
+    slug: "buying-house-flood-zone-connecticut",
+    title: "Buying a House in a Flood Zone in Connecticut: What to Check Before You Offer",
+    excerpt: "Before you make an offer, look up the address on the FEMA map, ask about past water damage and get a flood insurance quote.",
+    seoKeywords: "buying a house in a flood zone Connecticut, Connecticut flood map home buyers, Connecticut flood insurance before closing",
+    content: `
+      <p class="lead-paragraph">If you like a Connecticut home near a river, pond or the shoreline, look up the exact address before you set your offer price. Then ask two people for two different answers: your lender can tell you whether flood insurance is required for your loan, and an insurance agent can tell you what coverage for that home would cost.</p>
+      <p>Even if the home is nowhere near a river, it’s still worth asking about water. A flood map won’t tell you what the seller saw in the basement during the last heavy rain. You need both the map and the story of the property.</p>
+      <h2>Start with the address, not a town-wide map</h2>
+      <p>Search the address in FEMA’s Flood Map Service Center. Find the house on the map, not just the street name, and note the flood zone and date on the map. If the pin seems off, the boundary runs through the property, or you can’t tell whether it crosses the building itself, ask the local planning office and your lender. In West Hartford, the town’s flood hazard page points to both FEMA and its local map.</p>
+      <p>A map shows the flood risk FEMA has mapped. It doesn’t promise dry floors for a house outside the higher-risk area. Heavy rain and local drainage problems can affect a home even when a map doesn’t show it in a high-risk zone. The map is a useful first check, not a substitute for walking the property or asking about past water.</p>
+      <h2>Ask what happened, not just whether it flooded</h2>
+      <p>Ask the seller when water last reached the yard, garage, basement or living area. Ask where it came in, what was damaged, and whether there was a repair or an insurance claim. Read the seller’s property condition report, and ask for records if it mentions past water or flood insurance. If the report says “unknown,” treat it as an unanswered question, not as a “no.”</p>
+      <p>During the showing, pay attention to low doors, basement windows, yard slopes and where the downspouts empty. A sump pump doesn’t prove a house flooded, and a newly painted wall doesn’t prove it didn’t. Tell your inspector what the seller said and ask what they can see. In particular, ask which questions need a drainage specialist or another professional to answer.</p>
+      <h2>Get the insurance number while you can still use it</h2>
+      <p>Standard homeowners insurance generally doesn’t cover flooding. Ask an insurance agent for an address-specific flood quote and what it covers. Ask separately about the building, your belongings, and what is excluded in a basement. Confirm the deductible and the date coverage can start. If you’re financing the purchase, ask the lender whether it requires coverage for this address and which policy it will accept. Don’t assume a seller’s old premium tells you what you’ll pay.</p>
+      <p>Here’s why it matters. Suppose two houses look equally affordable, but one comes with a flood insurance quote of $1,800 per year. That’s $150 a month before any improvement to drainage or allowance for the deductible. The premium is made up, but the comparison is real: add your written quote to the same list as the mortgage, property tax, and other insurance. Then decide whether the house still fits your budget.</p>
+      <p>If the home is a condo, also ask for the association’s insurance information. Ask what the association covers and what you would have to insure yourself. Get those answers in writing rather than assuming the association’s policy would cover damage inside your unit.</p>
+      <h2>Make the next decision before your deadline</h2>
+      <p>If you like the house but the map, the seller’s answers and your quote don’t match, resist the urge to make peace with the cheapest number. Ask your agent and Connecticut real-estate attorney which questions can be answered before you commit and which contract deadlines matter. If you’ve already made an offer, set a date for getting each answer rather than waiting until closing week.</p>
+      <p>You don’t have to rule out every home with flood risk. You do need to know what you’d pay, what insurance would leave you to cover yourself, and whether there’s a water problem you’d have to fix. If you’re looking at two homes in Greater Hartford, bring Arek the addresses, the seller disclosures and any insurance quotes. It’s easier to compare the homes once you can see the same information side by side.</p>
+      <p><strong>Sources and related reading: </strong><a href="https://msc.fema.gov/portal/home">FEMA Flood Map Service Center</a>; <a href="https://portal.ct.gov/cid/consumer-information-center/flood-insurance">Connecticut Insurance Department: flood insurance</a>; <a href="https://portal.ct.gov/cid/consumer-information-center/consumer-alerts/2026-consumer-alerts/flood-risk-goes-beyond-the-flood-map">Connecticut Insurance Department: flood risk beyond the map</a>; <a href="https://www.westhartfordct.gov/town-departments/planning-zoning/flood-hazard-information">Town of West Hartford: flood hazard information</a>; <a href="https://portal.ct.gov/dcp/-/media/dcp/forms/residential-property-condition-report.pdf">Connecticut residential property condition report</a></p>
+      <p>Related reading: <a href="/blog/connecticut-seller-disclosure-form-buyers">Connecticut seller disclosure guide</a>.</p>
+      <p><a href="/contact">Contact GayRealEstateCT</a> to talk through your Connecticut move.</p>
+    `,
+    image: "/hero-house.png",
+    category: "BUYING GUIDE",
+    date: "2026-12-17",
+    readTime: "5 MIN READ",
+    author: "Arek Wtulich",
+    authorRole: "Licensed CT Realtor & LGBTQ+ Community Advocate",
+  },
+  {
+    id: 82,
+    slug: "oil-heat-running-cost-connecticut-home-buyers",
+    title: "Buying a House With Oil Heat in Connecticut: What Will It Cost to Run?",
+    excerpt: "Estimate heating-oil bills from a full year of deliveries and an address-specific quote before you buy a Connecticut home.",
+    seoKeywords: "buying a house with oil heat Connecticut, heating oil running cost Connecticut, heating oil gallons before buying",
+    content: `
+      <p class="lead-paragraph">If you’re looking at a Connecticut home with oil heat, ask for the last 12 months of deliveries before you decide what it costs to live there. You want to know the number of gallons delivered, not just the size of the seller’s last bill. Once you have the gallons, get a price from a dealer for that address and work out a rough annual fuel budget.</p>
+      <p>Heating oil isn’t a reason to rule out a house. But a sunny showing in October won’t tell you what it costs to keep that house warm in January.</p>
+      <h2>Ask for a full year of oil deliveries</h2>
+      <p>If the seller is willing to share delivery receipts, look for the dates, gallons, and price per gallon. Add up the gallons for a complete year, and ask whether the tank was much fuller at the start or end. Deliveries are a useful stand-in for what the household used, but a big difference in the amount left in the tank can throw off the estimate. If you can get a second year, compare them.</p>
+      <p>Ask what the oil runs. Does it heat the house only, or does it also heat the water? Was the home occupied year-round? Did the sellers use a heat pump or a wood stove on cold days? A family that keeps the house warmer or works from home may use more than the seller did. If the home was vacant for part of the year, don’t assume that year represents how you’ll live there.</p>
+      <h2>Run the math at two fuel prices</h2>
+      <p>Say the seller’s records show around 650 gallons over a full year. At an illustrative $3.50 per gallon, that’s $2,275 for the year, or about $190 a month if you spread it evenly. At $4.25 per gallon, it’s $2,762.50, or about $230 a month. Those are made-up prices, not what Connecticut dealers are charging today. They show how the same house can cost about $488 more per year without using a drop more oil.</p>
+      <p>Use Connecticut DEEP’s retail heating-oil price survey for context. Then get a quote for your address from a registered dealer. Ask about minimum delivery, whether the price assumes automatic delivery, and whether a service plan costs extra. A budget plan may spread payments over several months; it doesn’t necessarily fix the price. If you compare a fixed-price or capped plan with pay-as-you-go, ask what the written terms cover and what happens if you use more oil than expected.</p>
+      <h2>An average monthly budget isn’t a monthly bill</h2>
+      <p>Oil is delivered in batches. A home that averages $190 a month across the year can still need a much larger payment during a cold stretch. Ask the dealer how to check the tank level and when a refill is usually scheduled. If you’re moving in during the winter, ask what will be left in the tank and who pays for it under the sale agreement. Get the answer before booking movers, not on the first cold night.</p>
+      <h2>Keep the fuel number separate from the condition of the system</h2>
+      <p>The receipts tell you what the seller bought. They don’t tell you whether the heating equipment needs work. Ask for the date of the last service and have the equipment checked as part of your inspection plans. If there’s an old tank, or there might have been one underground, handle that as a separate question with your inspector and agent. Don’t let a low fuel estimate distract from a repair or issue that could cost much more.</p>
+      <h2>Compare the whole cost of both houses</h2>
+      <p>Put the oil estimate next to the mortgage, property taxes, home insurance and your budget for upkeep. For a home with a different heat source, ask for a year of those bills too. Compare similar households and uses where you can. A clean comparison is one you can explain: what the recent household used, what you would pay for it, and which part is still a guess.</p>
+      <p>If two Greater Hartford homes are on your list, bring Arek whatever bills and service records you’ve received. When one house has a full year of receipts and the other has only a ballpark figure, that’s a reason to ask for more information before deciding which is cheaper.</p>
+      <p><strong>Sources and related reading: </strong><a href="https://portal.ct.gov/deep/energy/energy-price-and-supply-information/">Connecticut DEEP: energy price surveys</a>; <a href="https://portal.ct.gov/dcp/knowledge-base/articles/consumer-topics/home-heating-oil/contract-types">Connecticut DCP: home heating oil contract types</a>; <a href="https://portal.ct.gov/dcp/knowledge-base/articles/consumer-topics/home-heating-oil/before-you-buy">Connecticut DCP: before buying heating oil</a>; <a href="/blog/underground-oil-tanks-connecticut-home-buyers">GayRealEstateCT: underground oil tank guide</a></p>
+      <p><a href="/contact">Contact GayRealEstateCT</a> to talk through your Connecticut move.</p>
+    `,
+    image: "/hero-house.png",
+    category: "BUYING GUIDE",
+    date: "2026-12-23",
+    readTime: "5 MIN READ",
+    author: "Arek Wtulich",
+    authorRole: "Licensed CT Realtor & LGBTQ+ Community Advocate",
+  },
+  {
+    id: 83,
+    slug: "west-hartford-vs-farmington-525k-home-budget",
+    title: "West Hartford vs. Farmington: What Does a $525,000 Budget Buy?",
+    excerpt: "Two closed sales show what a roughly $525,000 budget can buy in West Hartford or Farmington and what to compare on your own tours.",
+    seoKeywords: "West Hartford vs Farmington housing, West Hartford vs Farmington homebuyers, $525000 home budget Greater Hartford",
+    content: `
+      <p class="lead-paragraph">With around $525,000 to spend, you don’t have to choose between West Hartford and Farmington before you start looking. Two recent sales show why. A three-bedroom in West Hartford sold for $510,000. A four-bedroom in Farmington sold for $525,000. Same ballpark, different layouts. The next question is whether the extra room or a different location would make a bigger difference in your week.</p>
+      <h2>Two homes that actually sold</h2>
+      <div class="overflow-x-auto" tabindex="0" role="region" aria-label="Article comparison table"><table>
+      <thead>
+      <tr>
+      <th scope="col"><strong>Closed sale</strong></th>
+      <th scope="col"><strong>Price and date</strong></th>
+      <th scope="col"><strong>Size and layout</strong></th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td>94 Lancaster Road, West Hartford</td>
+      <td>$510,000, Oct. 6, 2026</td>
+      <td>3 beds, 2 baths, 1,456 sq. ft.</td>
+      </tr>
+      <tr>
+      <td>45 Northwoods Road, Farmington</td>
+      <td>$525,000, Dec. 2, 2026</td>
+      <td>4 beds, 2 baths, 1,977 sq. ft.</td>
+      </tr>
+      </tbody>
+      </table></div>
+      <p>In this pair, $15,000 more bought one more bedroom and 521 more listed square feet. It doesn’t mean that’s the deal you’ll get in Farmington, or that the two houses were in the same condition. They sold in different months. Use them to decide what you want to compare on your own tours, not to set an offer price.</p>
+      <p>Both homes sold above their asking prices. The West Hartford property was listed at $499,000; the Farmington property at $495,000. They started only $4,000 apart but finished $15,000 apart in the other direction. If $525,000 is your ceiling, ask your agent which listings are realistically within reach based on nearby closed sales. Don’t treat the asking price as the amount you’ll pay.</p>
+      <h2>Look at what the extra space would do for you</h2>
+      <p>Before you decide that four bedrooms beats three, give each room a job. Would the fourth bedroom let someone work from home without taking calls in the kitchen? Would a smaller house with a usable downstairs room do just as well? If you have friends or family staying often, check which bathroom they’d use and what privacy everyone would actually have.</p>
+      <p>Then look at what the added space might cost to own. Ask about the roof, heating system and any rooms that are hard to keep warm. A smaller place that needs a roof soon could cost more in the first few years than a larger one with fewer immediate repairs. Ask for dates, invoices and quotes rather than trying to tell from the photos.</p>
+      <h2>Try the two drives you’d make most often</h2>
+      <p>In West Hartford, test a real errand from the address you’re touring. If you like the Center or Blue Back Square, walk or drive there and see whether you’d actually make the trip during the week. A home with a West Hartford address isn’t automatically walkable to the places you use.</p>
+      <p>In Farmington, try the drive to work, UConn Health or the place you need to reach most. If buses matter to you, use CTtransit’s current Route 66 schedule to check the stop and the trip home, not just the lines on the map. Do both checks around the time you’d really travel. A quick Saturday drive tells you little about your Tuesday morning.</p>
+      <h2>Use the market report for context, not as a rule</h2>
+      <p>Use a town report to check the time period, property type and number of sales behind any median. A lower tax rate does not guarantee a lower bill, and a town-wide median does not tell you whether a specific house fits your budget. Compare the actual property tax bills on your shortlist and ask your agent for recent sales of similar homes.</p>
+      <h2>Give yourself room for the first year</h2>
+      <p>A purchase budget and a move-in budget aren’t the same. If the home at the top of your price range also needs urgent work, get an estimate before assuming you can afford both. If a condo or townhouse is on your shortlist, compare the dues and ask what they pay for. A lower sale price can leave more room for work or savings, but it isn’t a bargain if you’re paying for space you won’t use or giving up a route you depend on.</p>
+      <h2>Compare two addresses before choosing a town</h2>
+      <p>Write down the likely final price, the real property tax bill, the work the house might need, and the commute you tested. Include one small thing you’d notice every week, like whether you can get to the grocery store without the car or work without shutting yourself in a bedroom. If you’re down to two properties, bring Arek both addresses and the one trade-off you’re unsure about. That’s a better starting point than asking which town wins.</p>
+      <p><strong>Sources and related reading: </strong><a href="https://www.firstchoicerealtyne.com/property-search/detail/192/24192842/94-lancaster-rd-west-hartford-ct-06119/">Closed sale: 94 Lancaster Road</a>; <a href="https://www.trulia.com/home/45-northwoods-rd-farmington-ct-06032-59070362">Closed sale: 45 Northwoods Road</a>; <a href="https://smartmls-public.stats.showingtime.com/docs/lmu/x/WestHartford?src=page">SmartMLS: West Hartford market report</a>; <a href="https://smartmls-public.stats.showingtime.com/docs/lmu/x/Farmington?src=map">SmartMLS: Farmington market report</a>; <a href="https://www.cttransit.com/schedules">CTtransit routes and schedules</a>; <a href="/blog/connecticut-property-taxes-by-town">Connecticut property-tax guide</a></p>
+      <p><a href="/contact">Contact GayRealEstateCT</a> to talk through your Connecticut move.</p>
+    `,
+    image: "/west-hartford-lgbtq-hero.jpg",
+    category: "BUYING GUIDE",
+    date: "2026-12-29",
+    readTime: "5 MIN READ",
+    author: "Arek Wtulich",
+    authorRole: "Licensed CT Realtor & LGBTQ+ Community Advocate",
+  },
 ];
