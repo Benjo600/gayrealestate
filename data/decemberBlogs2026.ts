@@ -175,4 +175,95 @@ export const DECEMBER_2026_BLOGS: BlogPost[] = [
     author: "Arek Wtulich",
     authorRole: "Licensed CT Realtor & LGBTQ+ Community Advocate",
   },
+  {
+    id: 76,
+    slug: "stamford-train-station-parking-home-buyers",
+    title: "Stamford Train Station Parking: Test Your NYC Commute Before You Buy",
+    excerpt: "Compare Stamford, South Norwalk and Fairfield–Black Rock station access with a commute test that starts at the actual home.",
+    seoKeywords: "Stamford train station parking, Stamford commute to NYC, Connecticut Metro-North commuter parking",
+    content: `
+      <p><strong>October 2026 backfill</strong></p>
+      <p class="lead-paragraph">Two Connecticut homes can have the same train ride to Grand Central and very different commutes. One lets you walk to the platform. The other means driving, finding a garage space, and crossing to the right platform before the train leaves. Before you make an offer based on a commute, try the parts that a timetable doesn’t show.</p>
+      <h2>Which station would you actually use?</h2>
+      <p>Don’t assume the closest station on a map is your best option. Try the trip at the hour you’d normally leave and check how you’d get home on a late evening. Use <a href="https://www.mta.info/schedules/metro-north">Metro-North’s schedules</a> for the actual weekday trains you’re considering, and check parking with the operator rather than relying on a listing’s commute estimate.</p>
+      <div class="overflow-x-auto" tabindex="0" role="region" aria-label="Article comparison table"><table>
+      <thead>
+      <tr>
+      <th scope="col"><strong>Station</strong></th>
+      <th scope="col"><strong>Start here</strong></th>
+      <th scope="col"><strong>What to test from the home</strong></th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td>Stamford</td>
+      <td><a href="https://portal.ct.gov/DOT/Projects/Stamford-Station-Parking-Garage">CTDOT station garage</a> or <a href="https://www.stamfordct.gov/government/highways-rm-ttp/parking-copy/train-station-commuter-parking-lots-copy">city commuter lots</a></td>
+      <td>Time the drive, garage entry, and walk to the platform separately.</td>
+      </tr>
+      <tr>
+      <td>South Norwalk</td>
+      <td><a href="https://www.parknorwalk.org/parking-rates/">Norwalk Parking Authority rates</a></td>
+      <td>Confirm which facility and entrance you would use, then test the trip home after work.</td>
+      </tr>
+      <tr>
+      <td>Fairfield–Black Rock</td>
+      <td><a href="https://ctrail.zendesk.com/hc/en-us/articles/37707669166363-Fairfield-Black-Rock-Station-Guide">CTrail station guide</a></td>
+      <td>Check the lot or drop-off you plan to use and how long it takes to reach your platform.</td>
+      </tr>
+      </tbody>
+      </table></div>
+      <p>If you’re counting on a permit, check availability, eligibility, and what you’d do without one. If you’ll park by the day, check the rate for the hours you’ll really be there. Rates and rules can change; use the official pages for your move date.</p>
+      <h2>Try one commute from each address</h2>
+      <p>Leave from the block you’re considering, not from the station. On your phone, note when you leave, when you reach the platform, and when you reach work. Repeat the exercise for the return trip. If you plan to walk, pay attention to crossings and whether you’d still use the route after dark or in bad weather. If someone will drop you off, see whether the routine actually works for both schedules.</p>
+      <ul>
+      <li>Door to platform: walk or drive, parking, and the final walk to the train.</li>
+      <li>Platform to work: scheduled ride, cushion for a missed train, and the trip beyond Grand Central.</li>
+      <li>Return trip: the train you can catch after a late meeting and the last leg home.</li>
+      <li>Monthly cost: rail fare, parking, fuel or connecting transit, and a backup plan.</li>
+      </ul>
+      <h2>Put a price on convenience</h2>
+      <p>Suppose the drive-and-park option costs $12 extra on each of 12 office days a month. That’s <strong>$144 a month</strong> before fuel. If the same option adds 15 minutes each way, that’s <strong>six extra hours a month</strong>. Those are hypothetical numbers, not station fees. Put your actual results next to the two housing payments and decide whether the cheaper home is still the better deal.</p>
+      <p>If you’re still choosing towns, start with our <a href="/blog/moving-nyc-to-connecticut-lgbtq">guide to moving from NYC to Connecticut</a>. Once you have addresses, use this test to decide which one you’d still be happy commuting from six months after the move.</p>
+      <p><a href="/contact">Contact GayRealEstateCT</a> to talk through your Connecticut move.</p>
+    `,
+    image: "/stamford-ct-lgbtq-hero.jpg",
+    category: "RELOCATION",
+    date: "2026-12-22",
+    readTime: "3 MIN READ",
+    author: "Arek Wtulich",
+    authorRole: "Licensed CT Realtor & LGBTQ+ Community Advocate",
+  },
+  {
+    id: 77,
+    slug: "sell-before-buying-next-home-connecticut",
+    title: "Should You Sell Your House Before Buying the Next One in Connecticut?",
+    excerpt: "Compare selling first, buying first and lining up both closings, with practical examples of the cash and timing trade-offs.",
+    seoKeywords: "sell before buying Connecticut, buy or sell first Connecticut, coordinate buying and selling a home",
+    content: `
+      <p><strong>October 2026 backfill</strong></p>
+      <p class="lead-paragraph">If you need the money from your current home to buy the next one, selling first is usually the simpler plan to budget for. Buying first can make the move easier if you can afford both homes for longer than you expect. Closing on both homes the same day sounds like the best of both worlds, but it leaves you less room when something slips.</p>
+      <p>You don’t need to pick the order by guessing how fast the market will move. Start with what cash you can use today, what you need from the sale, and where you could stay if the dates don’t line up.</p>
+      <h2>Option 1: sell first so you know what you can spend</h2>
+      <p>This works best when your sale will provide most of the money for the next purchase or you don’t want to cover two homes at once. Once the sale closes, you know what you actually have. You can start shopping with a budget that doesn’t depend on an offer still making it through inspection and closing.</p>
+      <p>The trade-off is moving on someone else’s timeline. Before you list, price a short-term rental, storage and a second move. Ask whether it will work for your pets, commute or kids’ routines. If you want to stay in your home briefly after selling, ask your agent and attorney whether the buyer would agree and what the written terms would be. Don’t count on it until it’s agreed.</p>
+      <h2>Option 2: buy first if you can afford a slow sale</h2>
+      <p>Buying first can give you time to paint, move in stages or get kids settled without a gap. It also puts you in a position where you may have two mortgages, two sets of utilities and two insurance bills at once. Ask your lender what you can actually borrow before the sale, and use a budget that leaves room if your old house takes longer to sell.</p>
+      <p>Imagine your current home costs $2,200 a month to carry and the new one costs $2,900. That’s $5,100 a month together, or $10,200 over two months, before moving or repairs. The numbers are examples, not rates to expect. Run the same calculation for an extra month or two. If your plan only works when the old house sells immediately, buying first may put more pressure on you than it takes off.</p>
+      <h2>Option 3: line up the closings, but plan for a delay</h2>
+      <p>If the purchase needs money from the sale, ask both closing teams which transaction needs to go first and when the proceeds will actually be available. Agree on key handoff, movers and who calls whom if a date changes. Even two closings booked for the same day aren’t one transaction. Money, documents or the other buyer’s loan can be delayed.</p>
+      <p>Ask your Connecticut real-estate attorney how the contracts handle delays and whether either deal depends on the other closing. If your purchase uses a mortgage, confirm the lender’s timing for the Closing Disclosure and final cash to close. For a covered mortgage, the Consumer Financial Protection Bureau says you generally must receive the Closing Disclosure at least three business days before closing. Don’t leave the final timing conversation until the truck is booked.</p>
+      <h2>Use one page to choose the order</h2>
+      <p>Write down your cash available now, the amount you expect to keep from selling, what the lender wants for the next closing, and what one extra month would cost. Then decide what you’d do if your purchase moves back a week, or your sale moves back a month. A local rental, storage or a place offered by family can buy you time, but make sure it really works before making it part of the plan.</p>
+      <p>For example, a household with $40,000 available and $100,000 needed at the next closing has a $60,000 gap before its sale goes through. That’s the question to solve, not whether the new kitchen is worth stretching for. Showing the gap to your lender and your agent early can save you from falling for a home you can’t close on under the current plan.</p>
+      <p>If you’re selling in Greater Hartford and want to move straight into another home, tell Arek three things: how much of your sale you need for the purchase, your ideal move date, and what you’d do if the dates don’t match. Start with the order that still works on a bad week.</p>
+      <p><strong>Sources and related reading: </strong><a href="https://www.consumerfinance.gov/ask-cfpb/when-do-i-get-a-closing-disclosure-en-179/">CFPB: when you receive a Closing Disclosure</a>; <a href="/blog/selling-home-connecticut-lgbtq">GayRealEstateCT: selling a home in Connecticut</a>; <a href="/blog/connecticut-real-estate-contingencies-explained">GayRealEstateCT: offer contingencies</a></p>
+      <p><a href="/contact">Contact GayRealEstateCT</a> to talk through your Connecticut move.</p>
+    `,
+    image: "/hero-house.png",
+    category: "SELLING GUIDE",
+    date: "2026-12-24",
+    readTime: "5 MIN READ",
+    author: "Arek Wtulich",
+    authorRole: "Licensed CT Realtor & LGBTQ+ Community Advocate",
+  },
 ];

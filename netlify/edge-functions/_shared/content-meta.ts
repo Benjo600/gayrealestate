@@ -1644,6 +1644,30 @@ export const BLOG_META: EdgeBlogMeta[] = [
     "faq": []
   },
   {
+    "slug": "stamford-train-station-parking-home-buyers",
+    "title": "Stamford Train Station Parking: Test Your NYC Commute Before You Buy",
+    "excerpt": "Compare Stamford, South Norwalk and Fairfield–Black Rock station access with a commute test that starts at the actual home.",
+    "image": "/stamford-ct-lgbtq-hero.jpg",
+    "category": "RELOCATION",
+    "date": "2026-12-22",
+    "author": "Arek Wtulich",
+    "authorRole": "Licensed CT Realtor & LGBTQ+ Community Advocate",
+    "seoKeywords": "Stamford train station parking, Stamford commute to NYC, Connecticut Metro-North commuter parking",
+    "faq": []
+  },
+  {
+    "slug": "sell-before-buying-next-home-connecticut",
+    "title": "Should You Sell Your House Before Buying the Next One in Connecticut?",
+    "excerpt": "Compare selling first, buying first and lining up both closings, with practical examples of the cash and timing trade-offs.",
+    "image": "/hero-house.png",
+    "category": "SELLING GUIDE",
+    "date": "2026-12-24",
+    "author": "Arek Wtulich",
+    "authorRole": "Licensed CT Realtor & LGBTQ+ Community Advocate",
+    "seoKeywords": "sell before buying Connecticut, buy or sell first Connecticut, coordinate buying and selling a home",
+    "faq": []
+  },
+  {
     "slug": "connecticut-radon-testing-home-buyers",
     "title": "Connecticut Radon Testing When Buying a Home: Costs, Results & Next Steps",
     "excerpt": "Buying a home in Connecticut? Learn when to test for radon, how to read the results, what mitigation involves, and how to protect your deal.",
