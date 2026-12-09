@@ -864,7 +864,7 @@ export const BLOG_META: EdgeBlogMeta[] = [
       },
       {
         "question": "Why is the property tax escrow so large?",
-        "answer": "Connecticut properties are assessed at 70% of market value and taxed at the town's mill rate. In high-rate towns (West Hartford 44.78, Hartford 68.95), the annual tax on a typical home is $12,000–$20,000+. At 9–10 months of taxes collected upfront, the escrow deposit is proportionally large. This is why choosing a lower-mill-rate town materially affects your upfront costs."
+        "answer": "If required by your lender, the initial deposit depends on the property's tax bill and when the next payment is due. Check the number of months and the monthly amount in the Initial Escrow Payment section of your loan disclosures."
       },
       {
         "question": "Can I roll closing costs into my mortgage?",
@@ -907,8 +907,8 @@ export const BLOG_META: EdgeBlogMeta[] = [
   },
   {
     "slug": "connecticut-property-taxes-by-town",
-    "title": "Connecticut Property Taxes by Town: 2026 Mill Rates",
-    "excerpt": "Property taxes on a $400K home range from $3,038 in Washington to $19,306 in Hartford. Complete 2026 mill rate guide for all 169 CT towns.",
+    "title": "Connecticut Property Taxes by Town: FY 2026–27 Mill Rates",
+    "excerpt": "Compare FY 2026–27 mill rates for all 169 Connecticut towns. See how to estimate a home's property taxes and why Hartford's residential assessment is different.",
     "image": "/connecticut-property-taxes-hero.jpg",
     "category": "FINANCE & MORTGAGES",
     "date": "2026-06-07",
@@ -917,28 +917,24 @@ export const BLOG_META: EdgeBlogMeta[] = [
     "seoKeywords": "Connecticut property taxes by town, CT mill rates 2026, Connecticut mill rate table, property tax calculator Connecticut, lowest property tax towns CT",
     "faq": [
       {
-        "question": "Why are Connecticut property taxes so high compared to other states?",
-        "answer": "Connecticut has no county government — each of its 169 towns funds schools, roads, fire, and police entirely on its own. Towns with smaller grand lists relative to their service costs require higher mill rates. Hartford's rate is 68.95 in part because its taxable grand list is small relative to the city services it funds."
+        "question": "How do I estimate Connecticut property tax for a specific home?",
+        "answer": "Multiply the property's net taxable assessment by the applicable mill rate and divide by 1,000. Use the assessor's property record, not the asking price, and confirm any additional district rates or exemptions."
       },
       {
-        "question": "Which Connecticut town has the lowest property taxes in 2026?",
-        "answer": "Washington in Litchfield County has the lowest mill rate at 10.85. Greenwich (12.041) and Darien (14.69) are the lowest in Fairfield County and are more accessible to New York City commuters."
+        "question": "Does Hartford assess homes at 70% like other Connecticut towns?",
+        "answer": "No. For FY 2026–27, Hartford lists a 36.75% assessment ratio for qualifying one-, two-, and three-family residential property and a real estate rate of 69.95 mills. If the city appraises a qualifying home at $400,000, the illustrative annual base tax is about $10,283 before exemptions or adjustments."
       },
       {
-        "question": "Which Connecticut town has the highest property taxes?",
-        "answer": "Hartford has the highest mill rate at 68.95 — more than six times higher than Washington's rate. On a $400K home, that's a $19,306 annual tax bill vs. $3,038 in Washington."
+        "question": "Which Connecticut town has the lowest base mill rate in FY 2026–27?",
+        "answer": "In Connecticut's published FY 2026–27 municipal data, Salisbury has the lowest base real estate mill rate at 9.8 mills. A low base rate does not guarantee a lower bill: assessed values, districts and exemptions matter too."
       },
       {
-        "question": "Do property taxes affect what mortgage I qualify for?",
-        "answer": "Yes. Lenders include property taxes in your debt-to-income (DTI) ratio calculation. Higher annual taxes reduce the maximum mortgage you can qualify for at a given income. Always calculate total monthly cost — not just mortgage payment — when evaluating affordability."
+        "question": "Is the asking price the same as the town's appraised value?",
+        "answer": "Not necessarily. The town's appraisal comes from its assessment records and may reflect an earlier revaluation date. Look up the current assessment and most recent bill for the specific address."
       },
       {
-        "question": "Can I appeal my property tax assessment in Connecticut?",
-        "answer": "Yes. You can appeal to the town's Board of Assessment Appeals within a set window after revaluation notices are sent (typically February–March following a revaluation). If you believe your assessed value is too high relative to comparable sales, an appeal is worth pursuing — especially in high-rate towns."
-      },
-      {
-        "question": "How do property taxes work for LGBTQ couples in Connecticut?",
-        "answer": "Exactly the same as for any couple. Connecticut does not differentiate based on marital status or sexual orientation for property tax purposes. Jointly owned property is assessed normally. If you and your partner are unmarried, you can still take title as joint tenants or tenants in common — your attorney will advise on the best structure for your estate planning goals."
+        "question": "Can property taxes change after I buy?",
+        "answer": "Yes. The assessment, applicable tax rate and exemptions can change. Check the next local revaluation date and ask the assessor whether any part of the current bill depends on a seller-specific benefit."
       }
     ]
   },
@@ -1008,7 +1004,7 @@ export const BLOG_META: EdgeBlogMeta[] = [
       },
       {
         "question": "What's the difference between assessed value and market value in Connecticut?",
-        "answer": "Connecticut towns assess properties at 70% of fair market value. This means your tax bill is calculated on 70% of what the town believes your property is worth. If your home's fair market value is $400,000, its assessed value is $280,000, and your tax is $280,000 × mill rate ÷ 1,000. Towns conduct revaluations periodically — this can affect your tax bill significantly."
+        "answer": "Most Connecticut towns assess homes at 70% of the town's appraised value, which may differ from the sale price. Hartford uses a lower ratio for qualifying residential properties. Multiply the property's net taxable assessment by its applicable mill rate and divide by 1,000."
       }
     ]
   },
