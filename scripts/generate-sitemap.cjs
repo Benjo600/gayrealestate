@@ -84,6 +84,13 @@ const urlBlock = ({ loc, lastmod, changefreq, priority }) =>
 
 const parts = [];
 parts.push('<?xml version="1.0" encoding="UTF-8"?>');
+// The signed deploy handler matches this marker to the *public* sitemap
+// before sending. Do not put tokens, site IDs, or user data in the sitemap.
+const deployId = process.env.DEPLOY_ID || '';
+const commitRef = process.env.COMMIT_REF || '';
+if (process.env.CONTEXT === 'production' && /^[a-f0-9]{24}$/i.test(deployId) && /^[a-f0-9]{40}$/i.test(commitRef)) {
+  parts.push('<!-- blog-receipt-deploy:' + deployId.toLowerCase() + ':' + commitRef.toLowerCase() + ' -->');
+}
 parts.push('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">');
 
 parts.push('  <!-- Core Pages -->');

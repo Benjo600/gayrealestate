@@ -32,3 +32,17 @@ Uses mock transport, public HTML/XML fixtures, and a mocked filesystem. No Teleg
 For a later instant mode, connect Netlify's authenticated production deploy-success event to the same verify-and-format logic after opt-in. Use one durable shared atomic ledger, capture the exact published slugs for each deploy, and ignore previews or non-content deploys. Do not replace the verified receipt with a generic “deploy succeeded” notice.
 
 References: [Telegram bot setup](https://core.telegram.org/bots), [Telegram sendMessage](https://core.telegram.org/bots/api#sendmessage), [Netlify deploy notifications](https://docs.netlify.com/deploy/deploy-notifications/).
+
+## Optional automatic mode (stacked review branch)
+
+The native signed production-deploy adapter is **not deployed or enabled** by this branch. The event handler has no public HTTP route. Netlify's exact deploy ID and Git SHA are stamped in a harmless comment in the production sitemap during a Git build, then checked against the authenticated event on the canonical public domain. Preview, wrong-project, manual, incomplete and stale events cannot send. The handler waits only briefly for the matching sitemap, then checks each new article's canonical URL, metadata and indexability; it will not pretend a locked or stale deploy is live. A content-only deploy appears as one receipt after verification. Code-only deploys with no new slugs do not send.
+
+Only after recipient and wording approval, configure functions-scoped `BLOG_RECEIPT_SITE_ID` (exact Netlify project ID), your **dedicated** bot token and confirmed chat ID, and `BLOG_RECEIPT_SEND_APPROVED=yes` for the production context only. Leave all of these disabled in review/preview contexts. The **first enabled, successful production deploy only records a baseline** of existing slugs; schedule that as a no-new-post setup deploy so it cannot silently consume a wanted alert. Before enabling real delivery, test platform event and shared-blob compatibility on a disposable project/chat with explicit test approval. Never enable the live chat just to test.
+
+The shared `blog-publication-receipts` Blob store has an atomic claim. It records actual verified Netlify publication and separate verification times, new slugs, Telegram message IDs, and Connecticut `YYYY-MM` per batch in private history. Filter this history by month for a monthly record; no separate digest or scheduled send is activated. Do not mix the independent manual/local ledger and the automatic/shared ledger for the same posts. Never delete a pending claim or reset history blindly. Uncertain delivery freezes sending until the operator checks the actual recipient chat and reconciles the pending claim. A very delayed CDN switch, newer deploy during verification, >16 new posts, invalid metadata or oversized message can need manual review; do not assume every deploy necessarily generates a receipt.
+
+```sh
+node --test scripts/blog-publish-notifier.test.mjs
+```
+
+The tests use fake production pages, fake atomic Blob storage and fake Telegram transport. They do not prove hosted invocation or real delivery. See [Netlify function events](https://docs.netlify.com/build/functions/trigger-on-events/) and [Netlify Blobs conditional writes](https://docs.netlify.com/build/data-and-storage/netlify-blobs/).
