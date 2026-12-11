@@ -24,15 +24,15 @@ export type EdgeAgentMeta = {
 export const BLOG_META: EdgeBlogMeta[] = [
   {
     "slug": "holiday-events-wethersfield-rocky-hill-berlin-middletown-ct-december-2026",
-    "title": "Holiday Events in Wethersfield, Rocky Hill, Berlin & Middletown, CT: Dec 15, 2026 – Jan 2, 2027",
-    "excerpt": "Find free carriage rides, candlelit museum tours, concerts, a gingerbread contest and New Year’s Eve plans in four central Connecticut towns.",
+    "title": "Holiday Events in Hartford, Wethersfield, Rocky Hill, Berlin & Middletown, CT: Dec 15, 2026 – Jan 2, 2027",
+    "excerpt": "Free skating in Hartford, Wethersfield carriage rides, candlelit tours, concerts, a gingerbread contest and holiday lights near Hartford, Dec. 15 to Jan. 2.",
     "image": "/middletown-ct-lgbtq-hero.jpg",
     "imageAlt": "Brick storefronts along a Connecticut downtown street",
     "category": "LOCAL EVENTS",
     "date": "2026-12-11",
     "author": "Arek Wtulich",
     "authorRole": "REALTOR® · William Raveis Real Estate",
-    "seoKeywords": "holiday events Wethersfield CT, Rocky Hill CT events December 2026, Berlin CT holiday events, New Year's Eve Middletown CT",
+    "seoKeywords": "holiday events Hartford CT 2026, holiday events Wethersfield CT, Winterfest Hartford ice skating, First Night Hartford 2026, holiday lights near Hartford CT, Rocky Hill CT events December 2026, Berlin CT holiday events, New Year's Eve Middletown CT",
     "faq": [
       {
         "question": "Are there free things to do in Wethersfield this December?",
@@ -49,6 +49,14 @@ export const BLOG_META: EdgeBlogMeta[] = [
       {
         "question": "What is happening in Berlin, CT this holiday season?",
         "answer": "Berlin-Peck Memorial Library's gingerbread house contest runs through Dec. 21 (voting Dec. 14–19), and the String of Pearls Big Band plays the Cool Yule holiday dinner dance on Friday, Dec. 18 at Casa Mia at the Hawthorne on the Berlin Turnpike."
+      },
+      {
+        "question": "What holiday events are happening in Hartford after December 15?",
+        "answer": "Winterfest offers free skating at Bushnell Park. Glow Hartford and Holiday Enchantment both run through Dec. 23, Winterfair is Dec. 19–20, Hartford Stage’s A Christmas Carol runs through Dec. 27, and First Night Hartford is Dec. 31."
+      },
+      {
+        "question": "Where can I see holiday lights near Hartford?",
+        "answer": "Glow Hartford is indoors at the Connecticut Convention Center through Dec. 23. Nearby are Magic of Lights in East Hartford through Jan. 2, Hebron Lions Lights in Motion through Dec. 31, and Meriden’s Festival of Silver Lights through Jan. 3."
       },
       {
         "question": "Can I donate books in Rocky Hill?",
