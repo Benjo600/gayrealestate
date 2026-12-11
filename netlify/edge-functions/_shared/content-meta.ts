@@ -23,6 +23,40 @@ export type EdgeAgentMeta = {
 };
 export const BLOG_META: EdgeBlogMeta[] = [
   {
+    "slug": "holiday-events-wethersfield-rocky-hill-berlin-middletown-ct-december-2026",
+    "title": "Holiday Events in Wethersfield, Rocky Hill, Berlin & Middletown, CT: Dec 15, 2026 – Jan 2, 2027",
+    "excerpt": "Find free carriage rides, candlelit museum tours, concerts, a gingerbread contest and New Year’s Eve plans in four central Connecticut towns.",
+    "image": "/middletown-ct-lgbtq-hero.jpg",
+    "imageAlt": "Brick storefronts along a Connecticut downtown street",
+    "category": "LOCAL EVENTS",
+    "date": "2026-12-11",
+    "author": "Arek Wtulich",
+    "authorRole": "REALTOR® · William Raveis Real Estate",
+    "seoKeywords": "holiday events Wethersfield CT, Rocky Hill CT events December 2026, Berlin CT holiday events, New Year's Eve Middletown CT",
+    "faq": [
+      {
+        "question": "Are there free things to do in Wethersfield this December?",
+        "answer": "Yes. The Town of Wethersfield offers free horse-drawn carriage rides on Fridays, Saturdays and Sundays through Dec. 27 (11 a.m.–3 p.m.). Rides are subject to weather."
+      },
+      {
+        "question": "Is Dinosaur State Park open between Christmas and New Year's?",
+        "answer": "The park grounds and trails are open every day. The Exhibit Center is open Tuesday through Sunday, 9 a.m.–4:30 p.m., and is closed Mondays, Christmas Day and New Year's Day, according to CT State Parks."
+      },
+      {
+        "question": "Where can I hear live music in Middletown before New Year's?",
+        "answer": "Trinity Stage presents Embers in Transit on Friday, Dec. 18 at 7 p.m. at the Church of the Holy Trinity (381 Main St.), and the Polish Falcons Nest #519 hosts a public New Year's Eve party with a live band on Dec. 31 at 6:30 p.m."
+      },
+      {
+        "question": "What is happening in Berlin, CT this holiday season?",
+        "answer": "Berlin-Peck Memorial Library's gingerbread house contest runs through Dec. 21 (voting Dec. 14–19), and the String of Pearls Big Band plays the Cool Yule holiday dinner dance on Friday, Dec. 18 at Casa Mia at the Hawthorne on the Berlin Turnpike."
+      },
+      {
+        "question": "Can I donate books in Rocky Hill?",
+        "answer": "Yes. The Friends of the Rocky Hill Library accept gently used books, recent textbooks, DVDs, CDs, vinyl records, games and puzzles year-round at the library."
+      }
+    ]
+  },
+  {
     "slug": "best-places-to-live-in-connecticut-lgbtq",
     "title": "Best Places to Live in Connecticut for LGBTQ+ People: Cities, Towns & Neighborhoods",
     "excerpt": "Connecticut does not have one gay neighborhood — it has many. Compare New Haven, West Hartford, Stamford, Norwalk, Middletown, the shoreline, and Litchfield County by lifestyle fit.",

@@ -1,3 +1,4 @@
+import { HOLIDAY_EVENTS_DEC_2026 } from './holidayEventsDec2026';
 import { DECEMBER_2026_BLOGS } from './decemberBlogs2026';
 import { AUGUST_2026_BLOGS } from './augustBlogs2026';
 import { JULY_2026_BLOGS } from './julyBlogs2026';
@@ -21,6 +22,7 @@ export interface BlogPost {
 }
 
 export const BLOG_POSTS: BlogPost[] = [
+  HOLIDAY_EVENTS_DEC_2026,
     {
     id: 4,
     slug: "best-places-to-live-in-connecticut-lgbtq",
