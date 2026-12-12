@@ -1,3 +1,4 @@
+import { SELLER_MORTGAGE_DEC_2026 } from './sellerMortgageDec2026';
 import { HOLIDAY_EVENTS_DEC_2026 } from './holidayEventsDec2026';
 import { DECEMBER_2026_BLOGS } from './decemberBlogs2026';
 import { AUGUST_2026_BLOGS } from './augustBlogs2026';
@@ -22,6 +23,7 @@ export interface BlogPost {
 }
 
 export const BLOG_POSTS: BlogPost[] = [
+  ...SELLER_MORTGAGE_DEC_2026,
   HOLIDAY_EVENTS_DEC_2026,
     {
     id: 4,

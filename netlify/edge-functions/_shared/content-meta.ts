@@ -23,6 +23,32 @@ export type EdgeAgentMeta = {
 };
 export const BLOG_META: EdgeBlogMeta[] = [
   {
+    "slug": "connecticut-house-not-selling",
+    "title": "My Connecticut House Isn’t Selling. What Should I Change Before I Cut the Price?",
+    "excerpt": "Few showings, no offers, or deals falling apart? Find where buyers are dropping off and what to change before cutting your price.",
+    "image": "/connecticut-house-not-selling-cover.jpg",
+    "imageAlt": "A Connecticut-style clapboard house with a signpost by the sidewalk",
+    "category": "SELLING GUIDE",
+    "date": "2026-12-12",
+    "author": "",
+    "authorRole": "",
+    "seoKeywords": "can’t sell house, Connecticut house not selling, no offers on house, few showings, price reduction Connecticut",
+    "faq": []
+  },
+  {
+    "slug": "help-with-mortgage-payments-connecticut",
+    "title": "Need Help With Your Mortgage in Connecticut? Who to Call Before You Decide to Sell",
+    "excerpt": "Worried about missing a mortgage payment? Start with your servicer and a housing counselor. Know who to call, what to ask, and when selling may make sense.",
+    "image": "/connecticut-mortgage-help-cover.jpg",
+    "imageAlt": "A phone, envelopes, and a notebook on a kitchen table",
+    "category": "FINANCE & MORTGAGES",
+    "date": "2026-12-12",
+    "author": "",
+    "authorRole": "",
+    "seoKeywords": "help with mortgage, mortgage payment help Connecticut, mortgage servicer, Connecticut foreclosure help, HUD housing counselor",
+    "faq": []
+  },
+  {
     "slug": "holiday-events-wethersfield-rocky-hill-berlin-middletown-ct-december-2026",
     "title": "Holiday Events in Hartford, Wethersfield, Rocky Hill, Berlin & Middletown, CT: Dec 15, 2026 – Jan 2, 2027",
     "excerpt": "Free skating in Hartford, Wethersfield carriage rides, candlelit tours, concerts, a gingerbread contest and holiday lights near Hartford, Dec. 15 to Jan. 2.",

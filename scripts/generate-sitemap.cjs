@@ -20,6 +20,7 @@ const blogSources = [
   path.join(ROOT, 'data', 'augustBlogs2026.ts'),
   path.join(ROOT, 'data', 'decemberBlogs2026.ts'),
   path.join(ROOT, 'data', 'holidayEventsDec2026.ts'),
+  path.join(ROOT, 'data', 'sellerMortgageDec2026.ts'),
 ];
 const agentsSrc = fs.readFileSync(path.join(ROOT, 'data', 'agents.ts'), 'utf8');
 
